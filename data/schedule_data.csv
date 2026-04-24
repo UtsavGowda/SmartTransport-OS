@@ -1,0 +1,1041 @@
+route_id,route_name,trip_id,stop_id,stop_sequence,scheduled_departure
+R1,Central ↔ Whitefield,R1_T001,S1,1,06:00
+R1,Central ↔ Whitefield,R1_T001,S2,2,06:05
+R1,Central ↔ Whitefield,R1_T001,S4,3,06:10
+R1,Central ↔ Whitefield,R1_T001,S5,4,06:15
+R1,Central ↔ Whitefield,R1_T002,S1,1,06:15
+R1,Central ↔ Whitefield,R1_T002,S2,2,06:20
+R1,Central ↔ Whitefield,R1_T002,S4,3,06:25
+R1,Central ↔ Whitefield,R1_T002,S5,4,06:30
+R1,Central ↔ Whitefield,R1_T003,S1,1,06:30
+R1,Central ↔ Whitefield,R1_T003,S2,2,06:35
+R1,Central ↔ Whitefield,R1_T003,S4,3,06:40
+R1,Central ↔ Whitefield,R1_T003,S5,4,06:45
+R1,Central ↔ Whitefield,R1_T004,S1,1,06:45
+R1,Central ↔ Whitefield,R1_T004,S2,2,06:50
+R1,Central ↔ Whitefield,R1_T004,S4,3,06:55
+R1,Central ↔ Whitefield,R1_T004,S5,4,07:00
+R1,Central ↔ Whitefield,R1_T005,S1,1,07:00
+R1,Central ↔ Whitefield,R1_T005,S2,2,07:05
+R1,Central ↔ Whitefield,R1_T005,S4,3,07:10
+R1,Central ↔ Whitefield,R1_T005,S5,4,07:15
+R1,Central ↔ Whitefield,R1_T006,S1,1,07:15
+R1,Central ↔ Whitefield,R1_T006,S2,2,07:20
+R1,Central ↔ Whitefield,R1_T006,S4,3,07:25
+R1,Central ↔ Whitefield,R1_T006,S5,4,07:30
+R1,Central ↔ Whitefield,R1_T007,S1,1,07:30
+R1,Central ↔ Whitefield,R1_T007,S2,2,07:35
+R1,Central ↔ Whitefield,R1_T007,S4,3,07:40
+R1,Central ↔ Whitefield,R1_T007,S5,4,07:45
+R1,Central ↔ Whitefield,R1_T008,S1,1,07:45
+R1,Central ↔ Whitefield,R1_T008,S2,2,07:50
+R1,Central ↔ Whitefield,R1_T008,S4,3,07:55
+R1,Central ↔ Whitefield,R1_T008,S5,4,08:00
+R1,Central ↔ Whitefield,R1_T009,S1,1,08:00
+R1,Central ↔ Whitefield,R1_T009,S2,2,08:05
+R1,Central ↔ Whitefield,R1_T009,S4,3,08:10
+R1,Central ↔ Whitefield,R1_T009,S5,4,08:15
+R1,Central ↔ Whitefield,R1_T010,S1,1,08:15
+R1,Central ↔ Whitefield,R1_T010,S2,2,08:20
+R1,Central ↔ Whitefield,R1_T010,S4,3,08:25
+R1,Central ↔ Whitefield,R1_T010,S5,4,08:30
+R1,Central ↔ Whitefield,R1_T011,S1,1,08:30
+R1,Central ↔ Whitefield,R1_T011,S2,2,08:35
+R1,Central ↔ Whitefield,R1_T011,S4,3,08:40
+R1,Central ↔ Whitefield,R1_T011,S5,4,08:45
+R1,Central ↔ Whitefield,R1_T012,S1,1,08:45
+R1,Central ↔ Whitefield,R1_T012,S2,2,08:50
+R1,Central ↔ Whitefield,R1_T012,S4,3,08:55
+R1,Central ↔ Whitefield,R1_T012,S5,4,09:00
+R1,Central ↔ Whitefield,R1_T013,S1,1,09:00
+R1,Central ↔ Whitefield,R1_T013,S2,2,09:05
+R1,Central ↔ Whitefield,R1_T013,S4,3,09:10
+R1,Central ↔ Whitefield,R1_T013,S5,4,09:15
+R1,Central ↔ Whitefield,R1_T014,S1,1,09:15
+R1,Central ↔ Whitefield,R1_T014,S2,2,09:20
+R1,Central ↔ Whitefield,R1_T014,S4,3,09:25
+R1,Central ↔ Whitefield,R1_T014,S5,4,09:30
+R1,Central ↔ Whitefield,R1_T015,S1,1,09:30
+R1,Central ↔ Whitefield,R1_T015,S2,2,09:35
+R1,Central ↔ Whitefield,R1_T015,S4,3,09:40
+R1,Central ↔ Whitefield,R1_T015,S5,4,09:45
+R1,Central ↔ Whitefield,R1_T016,S1,1,09:45
+R1,Central ↔ Whitefield,R1_T016,S2,2,09:50
+R1,Central ↔ Whitefield,R1_T016,S4,3,09:55
+R1,Central ↔ Whitefield,R1_T016,S5,4,10:00
+R1,Central ↔ Whitefield,R1_T017,S1,1,10:00
+R1,Central ↔ Whitefield,R1_T017,S2,2,10:05
+R1,Central ↔ Whitefield,R1_T017,S4,3,10:10
+R1,Central ↔ Whitefield,R1_T017,S5,4,10:15
+R1,Central ↔ Whitefield,R1_T018,S1,1,10:15
+R1,Central ↔ Whitefield,R1_T018,S2,2,10:20
+R1,Central ↔ Whitefield,R1_T018,S4,3,10:25
+R1,Central ↔ Whitefield,R1_T018,S5,4,10:30
+R1,Central ↔ Whitefield,R1_T019,S1,1,10:30
+R1,Central ↔ Whitefield,R1_T019,S2,2,10:35
+R1,Central ↔ Whitefield,R1_T019,S4,3,10:40
+R1,Central ↔ Whitefield,R1_T019,S5,4,10:45
+R1,Central ↔ Whitefield,R1_T020,S1,1,10:45
+R1,Central ↔ Whitefield,R1_T020,S2,2,10:50
+R1,Central ↔ Whitefield,R1_T020,S4,3,10:55
+R1,Central ↔ Whitefield,R1_T020,S5,4,11:00
+R1,Central ↔ Whitefield,R1_T021,S1,1,11:00
+R1,Central ↔ Whitefield,R1_T021,S2,2,11:05
+R1,Central ↔ Whitefield,R1_T021,S4,3,11:10
+R1,Central ↔ Whitefield,R1_T021,S5,4,11:15
+R1,Central ↔ Whitefield,R1_T022,S1,1,11:15
+R1,Central ↔ Whitefield,R1_T022,S2,2,11:20
+R1,Central ↔ Whitefield,R1_T022,S4,3,11:25
+R1,Central ↔ Whitefield,R1_T022,S5,4,11:30
+R1,Central ↔ Whitefield,R1_T023,S1,1,11:30
+R1,Central ↔ Whitefield,R1_T023,S2,2,11:35
+R1,Central ↔ Whitefield,R1_T023,S4,3,11:40
+R1,Central ↔ Whitefield,R1_T023,S5,4,11:45
+R1,Central ↔ Whitefield,R1_T024,S1,1,11:45
+R1,Central ↔ Whitefield,R1_T024,S2,2,11:50
+R1,Central ↔ Whitefield,R1_T024,S4,3,11:55
+R1,Central ↔ Whitefield,R1_T024,S5,4,12:00
+R1,Central ↔ Whitefield,R1_T025,S1,1,12:00
+R1,Central ↔ Whitefield,R1_T025,S2,2,12:05
+R1,Central ↔ Whitefield,R1_T025,S4,3,12:10
+R1,Central ↔ Whitefield,R1_T025,S5,4,12:15
+R1,Central ↔ Whitefield,R1_T026,S1,1,12:15
+R1,Central ↔ Whitefield,R1_T026,S2,2,12:20
+R1,Central ↔ Whitefield,R1_T026,S4,3,12:25
+R1,Central ↔ Whitefield,R1_T026,S5,4,12:30
+R1,Central ↔ Whitefield,R1_T027,S1,1,12:30
+R1,Central ↔ Whitefield,R1_T027,S2,2,12:35
+R1,Central ↔ Whitefield,R1_T027,S4,3,12:40
+R1,Central ↔ Whitefield,R1_T027,S5,4,12:45
+R1,Central ↔ Whitefield,R1_T028,S1,1,12:45
+R1,Central ↔ Whitefield,R1_T028,S2,2,12:50
+R1,Central ↔ Whitefield,R1_T028,S4,3,12:55
+R1,Central ↔ Whitefield,R1_T028,S5,4,13:00
+R1,Central ↔ Whitefield,R1_T029,S1,1,13:00
+R1,Central ↔ Whitefield,R1_T029,S2,2,13:05
+R1,Central ↔ Whitefield,R1_T029,S4,3,13:10
+R1,Central ↔ Whitefield,R1_T029,S5,4,13:15
+R1,Central ↔ Whitefield,R1_T030,S1,1,13:15
+R1,Central ↔ Whitefield,R1_T030,S2,2,13:20
+R1,Central ↔ Whitefield,R1_T030,S4,3,13:25
+R1,Central ↔ Whitefield,R1_T030,S5,4,13:30
+R1,Central ↔ Whitefield,R1_T031,S1,1,13:30
+R1,Central ↔ Whitefield,R1_T031,S2,2,13:35
+R1,Central ↔ Whitefield,R1_T031,S4,3,13:40
+R1,Central ↔ Whitefield,R1_T031,S5,4,13:45
+R1,Central ↔ Whitefield,R1_T032,S1,1,13:45
+R1,Central ↔ Whitefield,R1_T032,S2,2,13:50
+R1,Central ↔ Whitefield,R1_T032,S4,3,13:55
+R1,Central ↔ Whitefield,R1_T032,S5,4,14:00
+R1,Central ↔ Whitefield,R1_T033,S1,1,14:00
+R1,Central ↔ Whitefield,R1_T033,S2,2,14:05
+R1,Central ↔ Whitefield,R1_T033,S4,3,14:10
+R1,Central ↔ Whitefield,R1_T033,S5,4,14:15
+R1,Central ↔ Whitefield,R1_T034,S1,1,14:15
+R1,Central ↔ Whitefield,R1_T034,S2,2,14:20
+R1,Central ↔ Whitefield,R1_T034,S4,3,14:25
+R1,Central ↔ Whitefield,R1_T034,S5,4,14:30
+R1,Central ↔ Whitefield,R1_T035,S1,1,14:30
+R1,Central ↔ Whitefield,R1_T035,S2,2,14:35
+R1,Central ↔ Whitefield,R1_T035,S4,3,14:40
+R1,Central ↔ Whitefield,R1_T035,S5,4,14:45
+R1,Central ↔ Whitefield,R1_T036,S1,1,14:45
+R1,Central ↔ Whitefield,R1_T036,S2,2,14:50
+R1,Central ↔ Whitefield,R1_T036,S4,3,14:55
+R1,Central ↔ Whitefield,R1_T036,S5,4,15:00
+R1,Central ↔ Whitefield,R1_T037,S1,1,15:00
+R1,Central ↔ Whitefield,R1_T037,S2,2,15:05
+R1,Central ↔ Whitefield,R1_T037,S4,3,15:10
+R1,Central ↔ Whitefield,R1_T037,S5,4,15:15
+R1,Central ↔ Whitefield,R1_T038,S1,1,15:15
+R1,Central ↔ Whitefield,R1_T038,S2,2,15:20
+R1,Central ↔ Whitefield,R1_T038,S4,3,15:25
+R1,Central ↔ Whitefield,R1_T038,S5,4,15:30
+R1,Central ↔ Whitefield,R1_T039,S1,1,15:30
+R1,Central ↔ Whitefield,R1_T039,S2,2,15:35
+R1,Central ↔ Whitefield,R1_T039,S4,3,15:40
+R1,Central ↔ Whitefield,R1_T039,S5,4,15:45
+R1,Central ↔ Whitefield,R1_T040,S1,1,15:45
+R1,Central ↔ Whitefield,R1_T040,S2,2,15:50
+R1,Central ↔ Whitefield,R1_T040,S4,3,15:55
+R1,Central ↔ Whitefield,R1_T040,S5,4,16:00
+R1,Central ↔ Whitefield,R1_T041,S1,1,16:00
+R1,Central ↔ Whitefield,R1_T041,S2,2,16:05
+R1,Central ↔ Whitefield,R1_T041,S4,3,16:10
+R1,Central ↔ Whitefield,R1_T041,S5,4,16:15
+R1,Central ↔ Whitefield,R1_T042,S1,1,16:15
+R1,Central ↔ Whitefield,R1_T042,S2,2,16:20
+R1,Central ↔ Whitefield,R1_T042,S4,3,16:25
+R1,Central ↔ Whitefield,R1_T042,S5,4,16:30
+R1,Central ↔ Whitefield,R1_T043,S1,1,16:30
+R1,Central ↔ Whitefield,R1_T043,S2,2,16:35
+R1,Central ↔ Whitefield,R1_T043,S4,3,16:40
+R1,Central ↔ Whitefield,R1_T043,S5,4,16:45
+R1,Central ↔ Whitefield,R1_T044,S1,1,16:45
+R1,Central ↔ Whitefield,R1_T044,S2,2,16:50
+R1,Central ↔ Whitefield,R1_T044,S4,3,16:55
+R1,Central ↔ Whitefield,R1_T044,S5,4,17:00
+R1,Central ↔ Whitefield,R1_T045,S1,1,17:00
+R1,Central ↔ Whitefield,R1_T045,S2,2,17:05
+R1,Central ↔ Whitefield,R1_T045,S4,3,17:10
+R1,Central ↔ Whitefield,R1_T045,S5,4,17:15
+R1,Central ↔ Whitefield,R1_T046,S1,1,17:15
+R1,Central ↔ Whitefield,R1_T046,S2,2,17:20
+R1,Central ↔ Whitefield,R1_T046,S4,3,17:25
+R1,Central ↔ Whitefield,R1_T046,S5,4,17:30
+R1,Central ↔ Whitefield,R1_T047,S1,1,17:30
+R1,Central ↔ Whitefield,R1_T047,S2,2,17:35
+R1,Central ↔ Whitefield,R1_T047,S4,3,17:40
+R1,Central ↔ Whitefield,R1_T047,S5,4,17:45
+R1,Central ↔ Whitefield,R1_T048,S1,1,17:45
+R1,Central ↔ Whitefield,R1_T048,S2,2,17:50
+R1,Central ↔ Whitefield,R1_T048,S4,3,17:55
+R1,Central ↔ Whitefield,R1_T048,S5,4,18:00
+R1,Central ↔ Whitefield,R1_T049,S1,1,18:00
+R1,Central ↔ Whitefield,R1_T049,S2,2,18:05
+R1,Central ↔ Whitefield,R1_T049,S4,3,18:10
+R1,Central ↔ Whitefield,R1_T049,S5,4,18:15
+R1,Central ↔ Whitefield,R1_T050,S1,1,18:15
+R1,Central ↔ Whitefield,R1_T050,S2,2,18:20
+R1,Central ↔ Whitefield,R1_T050,S4,3,18:25
+R1,Central ↔ Whitefield,R1_T050,S5,4,18:30
+R1,Central ↔ Whitefield,R1_T051,S1,1,18:30
+R1,Central ↔ Whitefield,R1_T051,S2,2,18:35
+R1,Central ↔ Whitefield,R1_T051,S4,3,18:40
+R1,Central ↔ Whitefield,R1_T051,S5,4,18:45
+R1,Central ↔ Whitefield,R1_T052,S1,1,18:45
+R1,Central ↔ Whitefield,R1_T052,S2,2,18:50
+R1,Central ↔ Whitefield,R1_T052,S4,3,18:55
+R1,Central ↔ Whitefield,R1_T052,S5,4,19:00
+R1,Central ↔ Whitefield,R1_T053,S1,1,19:00
+R1,Central ↔ Whitefield,R1_T053,S2,2,19:05
+R1,Central ↔ Whitefield,R1_T053,S4,3,19:10
+R1,Central ↔ Whitefield,R1_T053,S5,4,19:15
+R1,Central ↔ Whitefield,R1_T054,S1,1,19:15
+R1,Central ↔ Whitefield,R1_T054,S2,2,19:20
+R1,Central ↔ Whitefield,R1_T054,S4,3,19:25
+R1,Central ↔ Whitefield,R1_T054,S5,4,19:30
+R1,Central ↔ Whitefield,R1_T055,S1,1,19:30
+R1,Central ↔ Whitefield,R1_T055,S2,2,19:35
+R1,Central ↔ Whitefield,R1_T055,S4,3,19:40
+R1,Central ↔ Whitefield,R1_T055,S5,4,19:45
+R1,Central ↔ Whitefield,R1_T056,S1,1,19:45
+R1,Central ↔ Whitefield,R1_T056,S2,2,19:50
+R1,Central ↔ Whitefield,R1_T056,S4,3,19:55
+R1,Central ↔ Whitefield,R1_T056,S5,4,20:00
+R1,Central ↔ Whitefield,R1_T057,S1,1,20:00
+R1,Central ↔ Whitefield,R1_T057,S2,2,20:05
+R1,Central ↔ Whitefield,R1_T057,S4,3,20:10
+R1,Central ↔ Whitefield,R1_T057,S5,4,20:15
+R1,Central ↔ Whitefield,R1_T058,S1,1,20:15
+R1,Central ↔ Whitefield,R1_T058,S2,2,20:20
+R1,Central ↔ Whitefield,R1_T058,S4,3,20:25
+R1,Central ↔ Whitefield,R1_T058,S5,4,20:30
+R1,Central ↔ Whitefield,R1_T059,S1,1,20:30
+R1,Central ↔ Whitefield,R1_T059,S2,2,20:35
+R1,Central ↔ Whitefield,R1_T059,S4,3,20:40
+R1,Central ↔ Whitefield,R1_T059,S5,4,20:45
+R1,Central ↔ Whitefield,R1_T060,S1,1,20:45
+R1,Central ↔ Whitefield,R1_T060,S2,2,20:50
+R1,Central ↔ Whitefield,R1_T060,S4,3,20:55
+R1,Central ↔ Whitefield,R1_T060,S5,4,21:00
+R1,Central ↔ Whitefield,R1_T061,S1,1,21:00
+R1,Central ↔ Whitefield,R1_T061,S2,2,21:05
+R1,Central ↔ Whitefield,R1_T061,S4,3,21:10
+R1,Central ↔ Whitefield,R1_T061,S5,4,21:15
+R1,Central ↔ Whitefield,R1_T062,S1,1,21:15
+R1,Central ↔ Whitefield,R1_T062,S2,2,21:20
+R1,Central ↔ Whitefield,R1_T062,S4,3,21:25
+R1,Central ↔ Whitefield,R1_T062,S5,4,21:30
+R1,Central ↔ Whitefield,R1_T063,S1,1,21:30
+R1,Central ↔ Whitefield,R1_T063,S2,2,21:35
+R1,Central ↔ Whitefield,R1_T063,S4,3,21:40
+R1,Central ↔ Whitefield,R1_T063,S5,4,21:45
+R1,Central ↔ Whitefield,R1_T064,S1,1,21:45
+R1,Central ↔ Whitefield,R1_T064,S2,2,21:50
+R1,Central ↔ Whitefield,R1_T064,S4,3,21:55
+R1,Central ↔ Whitefield,R1_T064,S5,4,22:00
+R1,Central ↔ Whitefield,R1_T065,S1,1,22:00
+R1,Central ↔ Whitefield,R1_T065,S2,2,22:05
+R1,Central ↔ Whitefield,R1_T065,S4,3,22:10
+R1,Central ↔ Whitefield,R1_T065,S5,4,22:15
+R2,Central ↔ Electronic City,R2_T001,S1,1,06:00
+R2,Central ↔ Electronic City,R2_T001,S7,2,06:05
+R2,Central ↔ Electronic City,R2_T001,S3,3,06:10
+R2,Central ↔ Electronic City,R2_T001,S6,4,06:15
+R2,Central ↔ Electronic City,R2_T002,S1,1,06:15
+R2,Central ↔ Electronic City,R2_T002,S7,2,06:20
+R2,Central ↔ Electronic City,R2_T002,S3,3,06:25
+R2,Central ↔ Electronic City,R2_T002,S6,4,06:30
+R2,Central ↔ Electronic City,R2_T003,S1,1,06:30
+R2,Central ↔ Electronic City,R2_T003,S7,2,06:35
+R2,Central ↔ Electronic City,R2_T003,S3,3,06:40
+R2,Central ↔ Electronic City,R2_T003,S6,4,06:45
+R2,Central ↔ Electronic City,R2_T004,S1,1,06:45
+R2,Central ↔ Electronic City,R2_T004,S7,2,06:50
+R2,Central ↔ Electronic City,R2_T004,S3,3,06:55
+R2,Central ↔ Electronic City,R2_T004,S6,4,07:00
+R2,Central ↔ Electronic City,R2_T005,S1,1,07:00
+R2,Central ↔ Electronic City,R2_T005,S7,2,07:05
+R2,Central ↔ Electronic City,R2_T005,S3,3,07:10
+R2,Central ↔ Electronic City,R2_T005,S6,4,07:15
+R2,Central ↔ Electronic City,R2_T006,S1,1,07:15
+R2,Central ↔ Electronic City,R2_T006,S7,2,07:20
+R2,Central ↔ Electronic City,R2_T006,S3,3,07:25
+R2,Central ↔ Electronic City,R2_T006,S6,4,07:30
+R2,Central ↔ Electronic City,R2_T007,S1,1,07:30
+R2,Central ↔ Electronic City,R2_T007,S7,2,07:35
+R2,Central ↔ Electronic City,R2_T007,S3,3,07:40
+R2,Central ↔ Electronic City,R2_T007,S6,4,07:45
+R2,Central ↔ Electronic City,R2_T008,S1,1,07:45
+R2,Central ↔ Electronic City,R2_T008,S7,2,07:50
+R2,Central ↔ Electronic City,R2_T008,S3,3,07:55
+R2,Central ↔ Electronic City,R2_T008,S6,4,08:00
+R2,Central ↔ Electronic City,R2_T009,S1,1,08:00
+R2,Central ↔ Electronic City,R2_T009,S7,2,08:05
+R2,Central ↔ Electronic City,R2_T009,S3,3,08:10
+R2,Central ↔ Electronic City,R2_T009,S6,4,08:15
+R2,Central ↔ Electronic City,R2_T010,S1,1,08:15
+R2,Central ↔ Electronic City,R2_T010,S7,2,08:20
+R2,Central ↔ Electronic City,R2_T010,S3,3,08:25
+R2,Central ↔ Electronic City,R2_T010,S6,4,08:30
+R2,Central ↔ Electronic City,R2_T011,S1,1,08:30
+R2,Central ↔ Electronic City,R2_T011,S7,2,08:35
+R2,Central ↔ Electronic City,R2_T011,S3,3,08:40
+R2,Central ↔ Electronic City,R2_T011,S6,4,08:45
+R2,Central ↔ Electronic City,R2_T012,S1,1,08:45
+R2,Central ↔ Electronic City,R2_T012,S7,2,08:50
+R2,Central ↔ Electronic City,R2_T012,S3,3,08:55
+R2,Central ↔ Electronic City,R2_T012,S6,4,09:00
+R2,Central ↔ Electronic City,R2_T013,S1,1,09:00
+R2,Central ↔ Electronic City,R2_T013,S7,2,09:05
+R2,Central ↔ Electronic City,R2_T013,S3,3,09:10
+R2,Central ↔ Electronic City,R2_T013,S6,4,09:15
+R2,Central ↔ Electronic City,R2_T014,S1,1,09:15
+R2,Central ↔ Electronic City,R2_T014,S7,2,09:20
+R2,Central ↔ Electronic City,R2_T014,S3,3,09:25
+R2,Central ↔ Electronic City,R2_T014,S6,4,09:30
+R2,Central ↔ Electronic City,R2_T015,S1,1,09:30
+R2,Central ↔ Electronic City,R2_T015,S7,2,09:35
+R2,Central ↔ Electronic City,R2_T015,S3,3,09:40
+R2,Central ↔ Electronic City,R2_T015,S6,4,09:45
+R2,Central ↔ Electronic City,R2_T016,S1,1,09:45
+R2,Central ↔ Electronic City,R2_T016,S7,2,09:50
+R2,Central ↔ Electronic City,R2_T016,S3,3,09:55
+R2,Central ↔ Electronic City,R2_T016,S6,4,10:00
+R2,Central ↔ Electronic City,R2_T017,S1,1,10:00
+R2,Central ↔ Electronic City,R2_T017,S7,2,10:05
+R2,Central ↔ Electronic City,R2_T017,S3,3,10:10
+R2,Central ↔ Electronic City,R2_T017,S6,4,10:15
+R2,Central ↔ Electronic City,R2_T018,S1,1,10:15
+R2,Central ↔ Electronic City,R2_T018,S7,2,10:20
+R2,Central ↔ Electronic City,R2_T018,S3,3,10:25
+R2,Central ↔ Electronic City,R2_T018,S6,4,10:30
+R2,Central ↔ Electronic City,R2_T019,S1,1,10:30
+R2,Central ↔ Electronic City,R2_T019,S7,2,10:35
+R2,Central ↔ Electronic City,R2_T019,S3,3,10:40
+R2,Central ↔ Electronic City,R2_T019,S6,4,10:45
+R2,Central ↔ Electronic City,R2_T020,S1,1,10:45
+R2,Central ↔ Electronic City,R2_T020,S7,2,10:50
+R2,Central ↔ Electronic City,R2_T020,S3,3,10:55
+R2,Central ↔ Electronic City,R2_T020,S6,4,11:00
+R2,Central ↔ Electronic City,R2_T021,S1,1,11:00
+R2,Central ↔ Electronic City,R2_T021,S7,2,11:05
+R2,Central ↔ Electronic City,R2_T021,S3,3,11:10
+R2,Central ↔ Electronic City,R2_T021,S6,4,11:15
+R2,Central ↔ Electronic City,R2_T022,S1,1,11:15
+R2,Central ↔ Electronic City,R2_T022,S7,2,11:20
+R2,Central ↔ Electronic City,R2_T022,S3,3,11:25
+R2,Central ↔ Electronic City,R2_T022,S6,4,11:30
+R2,Central ↔ Electronic City,R2_T023,S1,1,11:30
+R2,Central ↔ Electronic City,R2_T023,S7,2,11:35
+R2,Central ↔ Electronic City,R2_T023,S3,3,11:40
+R2,Central ↔ Electronic City,R2_T023,S6,4,11:45
+R2,Central ↔ Electronic City,R2_T024,S1,1,11:45
+R2,Central ↔ Electronic City,R2_T024,S7,2,11:50
+R2,Central ↔ Electronic City,R2_T024,S3,3,11:55
+R2,Central ↔ Electronic City,R2_T024,S6,4,12:00
+R2,Central ↔ Electronic City,R2_T025,S1,1,12:00
+R2,Central ↔ Electronic City,R2_T025,S7,2,12:05
+R2,Central ↔ Electronic City,R2_T025,S3,3,12:10
+R2,Central ↔ Electronic City,R2_T025,S6,4,12:15
+R2,Central ↔ Electronic City,R2_T026,S1,1,12:15
+R2,Central ↔ Electronic City,R2_T026,S7,2,12:20
+R2,Central ↔ Electronic City,R2_T026,S3,3,12:25
+R2,Central ↔ Electronic City,R2_T026,S6,4,12:30
+R2,Central ↔ Electronic City,R2_T027,S1,1,12:30
+R2,Central ↔ Electronic City,R2_T027,S7,2,12:35
+R2,Central ↔ Electronic City,R2_T027,S3,3,12:40
+R2,Central ↔ Electronic City,R2_T027,S6,4,12:45
+R2,Central ↔ Electronic City,R2_T028,S1,1,12:45
+R2,Central ↔ Electronic City,R2_T028,S7,2,12:50
+R2,Central ↔ Electronic City,R2_T028,S3,3,12:55
+R2,Central ↔ Electronic City,R2_T028,S6,4,13:00
+R2,Central ↔ Electronic City,R2_T029,S1,1,13:00
+R2,Central ↔ Electronic City,R2_T029,S7,2,13:05
+R2,Central ↔ Electronic City,R2_T029,S3,3,13:10
+R2,Central ↔ Electronic City,R2_T029,S6,4,13:15
+R2,Central ↔ Electronic City,R2_T030,S1,1,13:15
+R2,Central ↔ Electronic City,R2_T030,S7,2,13:20
+R2,Central ↔ Electronic City,R2_T030,S3,3,13:25
+R2,Central ↔ Electronic City,R2_T030,S6,4,13:30
+R2,Central ↔ Electronic City,R2_T031,S1,1,13:30
+R2,Central ↔ Electronic City,R2_T031,S7,2,13:35
+R2,Central ↔ Electronic City,R2_T031,S3,3,13:40
+R2,Central ↔ Electronic City,R2_T031,S6,4,13:45
+R2,Central ↔ Electronic City,R2_T032,S1,1,13:45
+R2,Central ↔ Electronic City,R2_T032,S7,2,13:50
+R2,Central ↔ Electronic City,R2_T032,S3,3,13:55
+R2,Central ↔ Electronic City,R2_T032,S6,4,14:00
+R2,Central ↔ Electronic City,R2_T033,S1,1,14:00
+R2,Central ↔ Electronic City,R2_T033,S7,2,14:05
+R2,Central ↔ Electronic City,R2_T033,S3,3,14:10
+R2,Central ↔ Electronic City,R2_T033,S6,4,14:15
+R2,Central ↔ Electronic City,R2_T034,S1,1,14:15
+R2,Central ↔ Electronic City,R2_T034,S7,2,14:20
+R2,Central ↔ Electronic City,R2_T034,S3,3,14:25
+R2,Central ↔ Electronic City,R2_T034,S6,4,14:30
+R2,Central ↔ Electronic City,R2_T035,S1,1,14:30
+R2,Central ↔ Electronic City,R2_T035,S7,2,14:35
+R2,Central ↔ Electronic City,R2_T035,S3,3,14:40
+R2,Central ↔ Electronic City,R2_T035,S6,4,14:45
+R2,Central ↔ Electronic City,R2_T036,S1,1,14:45
+R2,Central ↔ Electronic City,R2_T036,S7,2,14:50
+R2,Central ↔ Electronic City,R2_T036,S3,3,14:55
+R2,Central ↔ Electronic City,R2_T036,S6,4,15:00
+R2,Central ↔ Electronic City,R2_T037,S1,1,15:00
+R2,Central ↔ Electronic City,R2_T037,S7,2,15:05
+R2,Central ↔ Electronic City,R2_T037,S3,3,15:10
+R2,Central ↔ Electronic City,R2_T037,S6,4,15:15
+R2,Central ↔ Electronic City,R2_T038,S1,1,15:15
+R2,Central ↔ Electronic City,R2_T038,S7,2,15:20
+R2,Central ↔ Electronic City,R2_T038,S3,3,15:25
+R2,Central ↔ Electronic City,R2_T038,S6,4,15:30
+R2,Central ↔ Electronic City,R2_T039,S1,1,15:30
+R2,Central ↔ Electronic City,R2_T039,S7,2,15:35
+R2,Central ↔ Electronic City,R2_T039,S3,3,15:40
+R2,Central ↔ Electronic City,R2_T039,S6,4,15:45
+R2,Central ↔ Electronic City,R2_T040,S1,1,15:45
+R2,Central ↔ Electronic City,R2_T040,S7,2,15:50
+R2,Central ↔ Electronic City,R2_T040,S3,3,15:55
+R2,Central ↔ Electronic City,R2_T040,S6,4,16:00
+R2,Central ↔ Electronic City,R2_T041,S1,1,16:00
+R2,Central ↔ Electronic City,R2_T041,S7,2,16:05
+R2,Central ↔ Electronic City,R2_T041,S3,3,16:10
+R2,Central ↔ Electronic City,R2_T041,S6,4,16:15
+R2,Central ↔ Electronic City,R2_T042,S1,1,16:15
+R2,Central ↔ Electronic City,R2_T042,S7,2,16:20
+R2,Central ↔ Electronic City,R2_T042,S3,3,16:25
+R2,Central ↔ Electronic City,R2_T042,S6,4,16:30
+R2,Central ↔ Electronic City,R2_T043,S1,1,16:30
+R2,Central ↔ Electronic City,R2_T043,S7,2,16:35
+R2,Central ↔ Electronic City,R2_T043,S3,3,16:40
+R2,Central ↔ Electronic City,R2_T043,S6,4,16:45
+R2,Central ↔ Electronic City,R2_T044,S1,1,16:45
+R2,Central ↔ Electronic City,R2_T044,S7,2,16:50
+R2,Central ↔ Electronic City,R2_T044,S3,3,16:55
+R2,Central ↔ Electronic City,R2_T044,S6,4,17:00
+R2,Central ↔ Electronic City,R2_T045,S1,1,17:00
+R2,Central ↔ Electronic City,R2_T045,S7,2,17:05
+R2,Central ↔ Electronic City,R2_T045,S3,3,17:10
+R2,Central ↔ Electronic City,R2_T045,S6,4,17:15
+R2,Central ↔ Electronic City,R2_T046,S1,1,17:15
+R2,Central ↔ Electronic City,R2_T046,S7,2,17:20
+R2,Central ↔ Electronic City,R2_T046,S3,3,17:25
+R2,Central ↔ Electronic City,R2_T046,S6,4,17:30
+R2,Central ↔ Electronic City,R2_T047,S1,1,17:30
+R2,Central ↔ Electronic City,R2_T047,S7,2,17:35
+R2,Central ↔ Electronic City,R2_T047,S3,3,17:40
+R2,Central ↔ Electronic City,R2_T047,S6,4,17:45
+R2,Central ↔ Electronic City,R2_T048,S1,1,17:45
+R2,Central ↔ Electronic City,R2_T048,S7,2,17:50
+R2,Central ↔ Electronic City,R2_T048,S3,3,17:55
+R2,Central ↔ Electronic City,R2_T048,S6,4,18:00
+R2,Central ↔ Electronic City,R2_T049,S1,1,18:00
+R2,Central ↔ Electronic City,R2_T049,S7,2,18:05
+R2,Central ↔ Electronic City,R2_T049,S3,3,18:10
+R2,Central ↔ Electronic City,R2_T049,S6,4,18:15
+R2,Central ↔ Electronic City,R2_T050,S1,1,18:15
+R2,Central ↔ Electronic City,R2_T050,S7,2,18:20
+R2,Central ↔ Electronic City,R2_T050,S3,3,18:25
+R2,Central ↔ Electronic City,R2_T050,S6,4,18:30
+R2,Central ↔ Electronic City,R2_T051,S1,1,18:30
+R2,Central ↔ Electronic City,R2_T051,S7,2,18:35
+R2,Central ↔ Electronic City,R2_T051,S3,3,18:40
+R2,Central ↔ Electronic City,R2_T051,S6,4,18:45
+R2,Central ↔ Electronic City,R2_T052,S1,1,18:45
+R2,Central ↔ Electronic City,R2_T052,S7,2,18:50
+R2,Central ↔ Electronic City,R2_T052,S3,3,18:55
+R2,Central ↔ Electronic City,R2_T052,S6,4,19:00
+R2,Central ↔ Electronic City,R2_T053,S1,1,19:00
+R2,Central ↔ Electronic City,R2_T053,S7,2,19:05
+R2,Central ↔ Electronic City,R2_T053,S3,3,19:10
+R2,Central ↔ Electronic City,R2_T053,S6,4,19:15
+R2,Central ↔ Electronic City,R2_T054,S1,1,19:15
+R2,Central ↔ Electronic City,R2_T054,S7,2,19:20
+R2,Central ↔ Electronic City,R2_T054,S3,3,19:25
+R2,Central ↔ Electronic City,R2_T054,S6,4,19:30
+R2,Central ↔ Electronic City,R2_T055,S1,1,19:30
+R2,Central ↔ Electronic City,R2_T055,S7,2,19:35
+R2,Central ↔ Electronic City,R2_T055,S3,3,19:40
+R2,Central ↔ Electronic City,R2_T055,S6,4,19:45
+R2,Central ↔ Electronic City,R2_T056,S1,1,19:45
+R2,Central ↔ Electronic City,R2_T056,S7,2,19:50
+R2,Central ↔ Electronic City,R2_T056,S3,3,19:55
+R2,Central ↔ Electronic City,R2_T056,S6,4,20:00
+R2,Central ↔ Electronic City,R2_T057,S1,1,20:00
+R2,Central ↔ Electronic City,R2_T057,S7,2,20:05
+R2,Central ↔ Electronic City,R2_T057,S3,3,20:10
+R2,Central ↔ Electronic City,R2_T057,S6,4,20:15
+R2,Central ↔ Electronic City,R2_T058,S1,1,20:15
+R2,Central ↔ Electronic City,R2_T058,S7,2,20:20
+R2,Central ↔ Electronic City,R2_T058,S3,3,20:25
+R2,Central ↔ Electronic City,R2_T058,S6,4,20:30
+R2,Central ↔ Electronic City,R2_T059,S1,1,20:30
+R2,Central ↔ Electronic City,R2_T059,S7,2,20:35
+R2,Central ↔ Electronic City,R2_T059,S3,3,20:40
+R2,Central ↔ Electronic City,R2_T059,S6,4,20:45
+R2,Central ↔ Electronic City,R2_T060,S1,1,20:45
+R2,Central ↔ Electronic City,R2_T060,S7,2,20:50
+R2,Central ↔ Electronic City,R2_T060,S3,3,20:55
+R2,Central ↔ Electronic City,R2_T060,S6,4,21:00
+R2,Central ↔ Electronic City,R2_T061,S1,1,21:00
+R2,Central ↔ Electronic City,R2_T061,S7,2,21:05
+R2,Central ↔ Electronic City,R2_T061,S3,3,21:10
+R2,Central ↔ Electronic City,R2_T061,S6,4,21:15
+R2,Central ↔ Electronic City,R2_T062,S1,1,21:15
+R2,Central ↔ Electronic City,R2_T062,S7,2,21:20
+R2,Central ↔ Electronic City,R2_T062,S3,3,21:25
+R2,Central ↔ Electronic City,R2_T062,S6,4,21:30
+R2,Central ↔ Electronic City,R2_T063,S1,1,21:30
+R2,Central ↔ Electronic City,R2_T063,S7,2,21:35
+R2,Central ↔ Electronic City,R2_T063,S3,3,21:40
+R2,Central ↔ Electronic City,R2_T063,S6,4,21:45
+R2,Central ↔ Electronic City,R2_T064,S1,1,21:45
+R2,Central ↔ Electronic City,R2_T064,S7,2,21:50
+R2,Central ↔ Electronic City,R2_T064,S3,3,21:55
+R2,Central ↔ Electronic City,R2_T064,S6,4,22:00
+R2,Central ↔ Electronic City,R2_T065,S1,1,22:00
+R2,Central ↔ Electronic City,R2_T065,S7,2,22:05
+R2,Central ↔ Electronic City,R2_T065,S3,3,22:10
+R2,Central ↔ Electronic City,R2_T065,S6,4,22:15
+R3,Yeshwanthpur ↔ Koramangala,R3_T001,S8,1,06:00
+R3,Yeshwanthpur ↔ Koramangala,R3_T001,S1,2,06:05
+R3,Yeshwanthpur ↔ Koramangala,R3_T001,S2,3,06:10
+R3,Yeshwanthpur ↔ Koramangala,R3_T001,S3,4,06:15
+R3,Yeshwanthpur ↔ Koramangala,R3_T002,S8,1,06:15
+R3,Yeshwanthpur ↔ Koramangala,R3_T002,S1,2,06:20
+R3,Yeshwanthpur ↔ Koramangala,R3_T002,S2,3,06:25
+R3,Yeshwanthpur ↔ Koramangala,R3_T002,S3,4,06:30
+R3,Yeshwanthpur ↔ Koramangala,R3_T003,S8,1,06:30
+R3,Yeshwanthpur ↔ Koramangala,R3_T003,S1,2,06:35
+R3,Yeshwanthpur ↔ Koramangala,R3_T003,S2,3,06:40
+R3,Yeshwanthpur ↔ Koramangala,R3_T003,S3,4,06:45
+R3,Yeshwanthpur ↔ Koramangala,R3_T004,S8,1,06:45
+R3,Yeshwanthpur ↔ Koramangala,R3_T004,S1,2,06:50
+R3,Yeshwanthpur ↔ Koramangala,R3_T004,S2,3,06:55
+R3,Yeshwanthpur ↔ Koramangala,R3_T004,S3,4,07:00
+R3,Yeshwanthpur ↔ Koramangala,R3_T005,S8,1,07:00
+R3,Yeshwanthpur ↔ Koramangala,R3_T005,S1,2,07:05
+R3,Yeshwanthpur ↔ Koramangala,R3_T005,S2,3,07:10
+R3,Yeshwanthpur ↔ Koramangala,R3_T005,S3,4,07:15
+R3,Yeshwanthpur ↔ Koramangala,R3_T006,S8,1,07:15
+R3,Yeshwanthpur ↔ Koramangala,R3_T006,S1,2,07:20
+R3,Yeshwanthpur ↔ Koramangala,R3_T006,S2,3,07:25
+R3,Yeshwanthpur ↔ Koramangala,R3_T006,S3,4,07:30
+R3,Yeshwanthpur ↔ Koramangala,R3_T007,S8,1,07:30
+R3,Yeshwanthpur ↔ Koramangala,R3_T007,S1,2,07:35
+R3,Yeshwanthpur ↔ Koramangala,R3_T007,S2,3,07:40
+R3,Yeshwanthpur ↔ Koramangala,R3_T007,S3,4,07:45
+R3,Yeshwanthpur ↔ Koramangala,R3_T008,S8,1,07:45
+R3,Yeshwanthpur ↔ Koramangala,R3_T008,S1,2,07:50
+R3,Yeshwanthpur ↔ Koramangala,R3_T008,S2,3,07:55
+R3,Yeshwanthpur ↔ Koramangala,R3_T008,S3,4,08:00
+R3,Yeshwanthpur ↔ Koramangala,R3_T009,S8,1,08:00
+R3,Yeshwanthpur ↔ Koramangala,R3_T009,S1,2,08:05
+R3,Yeshwanthpur ↔ Koramangala,R3_T009,S2,3,08:10
+R3,Yeshwanthpur ↔ Koramangala,R3_T009,S3,4,08:15
+R3,Yeshwanthpur ↔ Koramangala,R3_T010,S8,1,08:15
+R3,Yeshwanthpur ↔ Koramangala,R3_T010,S1,2,08:20
+R3,Yeshwanthpur ↔ Koramangala,R3_T010,S2,3,08:25
+R3,Yeshwanthpur ↔ Koramangala,R3_T010,S3,4,08:30
+R3,Yeshwanthpur ↔ Koramangala,R3_T011,S8,1,08:30
+R3,Yeshwanthpur ↔ Koramangala,R3_T011,S1,2,08:35
+R3,Yeshwanthpur ↔ Koramangala,R3_T011,S2,3,08:40
+R3,Yeshwanthpur ↔ Koramangala,R3_T011,S3,4,08:45
+R3,Yeshwanthpur ↔ Koramangala,R3_T012,S8,1,08:45
+R3,Yeshwanthpur ↔ Koramangala,R3_T012,S1,2,08:50
+R3,Yeshwanthpur ↔ Koramangala,R3_T012,S2,3,08:55
+R3,Yeshwanthpur ↔ Koramangala,R3_T012,S3,4,09:00
+R3,Yeshwanthpur ↔ Koramangala,R3_T013,S8,1,09:00
+R3,Yeshwanthpur ↔ Koramangala,R3_T013,S1,2,09:05
+R3,Yeshwanthpur ↔ Koramangala,R3_T013,S2,3,09:10
+R3,Yeshwanthpur ↔ Koramangala,R3_T013,S3,4,09:15
+R3,Yeshwanthpur ↔ Koramangala,R3_T014,S8,1,09:15
+R3,Yeshwanthpur ↔ Koramangala,R3_T014,S1,2,09:20
+R3,Yeshwanthpur ↔ Koramangala,R3_T014,S2,3,09:25
+R3,Yeshwanthpur ↔ Koramangala,R3_T014,S3,4,09:30
+R3,Yeshwanthpur ↔ Koramangala,R3_T015,S8,1,09:30
+R3,Yeshwanthpur ↔ Koramangala,R3_T015,S1,2,09:35
+R3,Yeshwanthpur ↔ Koramangala,R3_T015,S2,3,09:40
+R3,Yeshwanthpur ↔ Koramangala,R3_T015,S3,4,09:45
+R3,Yeshwanthpur ↔ Koramangala,R3_T016,S8,1,09:45
+R3,Yeshwanthpur ↔ Koramangala,R3_T016,S1,2,09:50
+R3,Yeshwanthpur ↔ Koramangala,R3_T016,S2,3,09:55
+R3,Yeshwanthpur ↔ Koramangala,R3_T016,S3,4,10:00
+R3,Yeshwanthpur ↔ Koramangala,R3_T017,S8,1,10:00
+R3,Yeshwanthpur ↔ Koramangala,R3_T017,S1,2,10:05
+R3,Yeshwanthpur ↔ Koramangala,R3_T017,S2,3,10:10
+R3,Yeshwanthpur ↔ Koramangala,R3_T017,S3,4,10:15
+R3,Yeshwanthpur ↔ Koramangala,R3_T018,S8,1,10:15
+R3,Yeshwanthpur ↔ Koramangala,R3_T018,S1,2,10:20
+R3,Yeshwanthpur ↔ Koramangala,R3_T018,S2,3,10:25
+R3,Yeshwanthpur ↔ Koramangala,R3_T018,S3,4,10:30
+R3,Yeshwanthpur ↔ Koramangala,R3_T019,S8,1,10:30
+R3,Yeshwanthpur ↔ Koramangala,R3_T019,S1,2,10:35
+R3,Yeshwanthpur ↔ Koramangala,R3_T019,S2,3,10:40
+R3,Yeshwanthpur ↔ Koramangala,R3_T019,S3,4,10:45
+R3,Yeshwanthpur ↔ Koramangala,R3_T020,S8,1,10:45
+R3,Yeshwanthpur ↔ Koramangala,R3_T020,S1,2,10:50
+R3,Yeshwanthpur ↔ Koramangala,R3_T020,S2,3,10:55
+R3,Yeshwanthpur ↔ Koramangala,R3_T020,S3,4,11:00
+R3,Yeshwanthpur ↔ Koramangala,R3_T021,S8,1,11:00
+R3,Yeshwanthpur ↔ Koramangala,R3_T021,S1,2,11:05
+R3,Yeshwanthpur ↔ Koramangala,R3_T021,S2,3,11:10
+R3,Yeshwanthpur ↔ Koramangala,R3_T021,S3,4,11:15
+R3,Yeshwanthpur ↔ Koramangala,R3_T022,S8,1,11:15
+R3,Yeshwanthpur ↔ Koramangala,R3_T022,S1,2,11:20
+R3,Yeshwanthpur ↔ Koramangala,R3_T022,S2,3,11:25
+R3,Yeshwanthpur ↔ Koramangala,R3_T022,S3,4,11:30
+R3,Yeshwanthpur ↔ Koramangala,R3_T023,S8,1,11:30
+R3,Yeshwanthpur ↔ Koramangala,R3_T023,S1,2,11:35
+R3,Yeshwanthpur ↔ Koramangala,R3_T023,S2,3,11:40
+R3,Yeshwanthpur ↔ Koramangala,R3_T023,S3,4,11:45
+R3,Yeshwanthpur ↔ Koramangala,R3_T024,S8,1,11:45
+R3,Yeshwanthpur ↔ Koramangala,R3_T024,S1,2,11:50
+R3,Yeshwanthpur ↔ Koramangala,R3_T024,S2,3,11:55
+R3,Yeshwanthpur ↔ Koramangala,R3_T024,S3,4,12:00
+R3,Yeshwanthpur ↔ Koramangala,R3_T025,S8,1,12:00
+R3,Yeshwanthpur ↔ Koramangala,R3_T025,S1,2,12:05
+R3,Yeshwanthpur ↔ Koramangala,R3_T025,S2,3,12:10
+R3,Yeshwanthpur ↔ Koramangala,R3_T025,S3,4,12:15
+R3,Yeshwanthpur ↔ Koramangala,R3_T026,S8,1,12:15
+R3,Yeshwanthpur ↔ Koramangala,R3_T026,S1,2,12:20
+R3,Yeshwanthpur ↔ Koramangala,R3_T026,S2,3,12:25
+R3,Yeshwanthpur ↔ Koramangala,R3_T026,S3,4,12:30
+R3,Yeshwanthpur ↔ Koramangala,R3_T027,S8,1,12:30
+R3,Yeshwanthpur ↔ Koramangala,R3_T027,S1,2,12:35
+R3,Yeshwanthpur ↔ Koramangala,R3_T027,S2,3,12:40
+R3,Yeshwanthpur ↔ Koramangala,R3_T027,S3,4,12:45
+R3,Yeshwanthpur ↔ Koramangala,R3_T028,S8,1,12:45
+R3,Yeshwanthpur ↔ Koramangala,R3_T028,S1,2,12:50
+R3,Yeshwanthpur ↔ Koramangala,R3_T028,S2,3,12:55
+R3,Yeshwanthpur ↔ Koramangala,R3_T028,S3,4,13:00
+R3,Yeshwanthpur ↔ Koramangala,R3_T029,S8,1,13:00
+R3,Yeshwanthpur ↔ Koramangala,R3_T029,S1,2,13:05
+R3,Yeshwanthpur ↔ Koramangala,R3_T029,S2,3,13:10
+R3,Yeshwanthpur ↔ Koramangala,R3_T029,S3,4,13:15
+R3,Yeshwanthpur ↔ Koramangala,R3_T030,S8,1,13:15
+R3,Yeshwanthpur ↔ Koramangala,R3_T030,S1,2,13:20
+R3,Yeshwanthpur ↔ Koramangala,R3_T030,S2,3,13:25
+R3,Yeshwanthpur ↔ Koramangala,R3_T030,S3,4,13:30
+R3,Yeshwanthpur ↔ Koramangala,R3_T031,S8,1,13:30
+R3,Yeshwanthpur ↔ Koramangala,R3_T031,S1,2,13:35
+R3,Yeshwanthpur ↔ Koramangala,R3_T031,S2,3,13:40
+R3,Yeshwanthpur ↔ Koramangala,R3_T031,S3,4,13:45
+R3,Yeshwanthpur ↔ Koramangala,R3_T032,S8,1,13:45
+R3,Yeshwanthpur ↔ Koramangala,R3_T032,S1,2,13:50
+R3,Yeshwanthpur ↔ Koramangala,R3_T032,S2,3,13:55
+R3,Yeshwanthpur ↔ Koramangala,R3_T032,S3,4,14:00
+R3,Yeshwanthpur ↔ Koramangala,R3_T033,S8,1,14:00
+R3,Yeshwanthpur ↔ Koramangala,R3_T033,S1,2,14:05
+R3,Yeshwanthpur ↔ Koramangala,R3_T033,S2,3,14:10
+R3,Yeshwanthpur ↔ Koramangala,R3_T033,S3,4,14:15
+R3,Yeshwanthpur ↔ Koramangala,R3_T034,S8,1,14:15
+R3,Yeshwanthpur ↔ Koramangala,R3_T034,S1,2,14:20
+R3,Yeshwanthpur ↔ Koramangala,R3_T034,S2,3,14:25
+R3,Yeshwanthpur ↔ Koramangala,R3_T034,S3,4,14:30
+R3,Yeshwanthpur ↔ Koramangala,R3_T035,S8,1,14:30
+R3,Yeshwanthpur ↔ Koramangala,R3_T035,S1,2,14:35
+R3,Yeshwanthpur ↔ Koramangala,R3_T035,S2,3,14:40
+R3,Yeshwanthpur ↔ Koramangala,R3_T035,S3,4,14:45
+R3,Yeshwanthpur ↔ Koramangala,R3_T036,S8,1,14:45
+R3,Yeshwanthpur ↔ Koramangala,R3_T036,S1,2,14:50
+R3,Yeshwanthpur ↔ Koramangala,R3_T036,S2,3,14:55
+R3,Yeshwanthpur ↔ Koramangala,R3_T036,S3,4,15:00
+R3,Yeshwanthpur ↔ Koramangala,R3_T037,S8,1,15:00
+R3,Yeshwanthpur ↔ Koramangala,R3_T037,S1,2,15:05
+R3,Yeshwanthpur ↔ Koramangala,R3_T037,S2,3,15:10
+R3,Yeshwanthpur ↔ Koramangala,R3_T037,S3,4,15:15
+R3,Yeshwanthpur ↔ Koramangala,R3_T038,S8,1,15:15
+R3,Yeshwanthpur ↔ Koramangala,R3_T038,S1,2,15:20
+R3,Yeshwanthpur ↔ Koramangala,R3_T038,S2,3,15:25
+R3,Yeshwanthpur ↔ Koramangala,R3_T038,S3,4,15:30
+R3,Yeshwanthpur ↔ Koramangala,R3_T039,S8,1,15:30
+R3,Yeshwanthpur ↔ Koramangala,R3_T039,S1,2,15:35
+R3,Yeshwanthpur ↔ Koramangala,R3_T039,S2,3,15:40
+R3,Yeshwanthpur ↔ Koramangala,R3_T039,S3,4,15:45
+R3,Yeshwanthpur ↔ Koramangala,R3_T040,S8,1,15:45
+R3,Yeshwanthpur ↔ Koramangala,R3_T040,S1,2,15:50
+R3,Yeshwanthpur ↔ Koramangala,R3_T040,S2,3,15:55
+R3,Yeshwanthpur ↔ Koramangala,R3_T040,S3,4,16:00
+R3,Yeshwanthpur ↔ Koramangala,R3_T041,S8,1,16:00
+R3,Yeshwanthpur ↔ Koramangala,R3_T041,S1,2,16:05
+R3,Yeshwanthpur ↔ Koramangala,R3_T041,S2,3,16:10
+R3,Yeshwanthpur ↔ Koramangala,R3_T041,S3,4,16:15
+R3,Yeshwanthpur ↔ Koramangala,R3_T042,S8,1,16:15
+R3,Yeshwanthpur ↔ Koramangala,R3_T042,S1,2,16:20
+R3,Yeshwanthpur ↔ Koramangala,R3_T042,S2,3,16:25
+R3,Yeshwanthpur ↔ Koramangala,R3_T042,S3,4,16:30
+R3,Yeshwanthpur ↔ Koramangala,R3_T043,S8,1,16:30
+R3,Yeshwanthpur ↔ Koramangala,R3_T043,S1,2,16:35
+R3,Yeshwanthpur ↔ Koramangala,R3_T043,S2,3,16:40
+R3,Yeshwanthpur ↔ Koramangala,R3_T043,S3,4,16:45
+R3,Yeshwanthpur ↔ Koramangala,R3_T044,S8,1,16:45
+R3,Yeshwanthpur ↔ Koramangala,R3_T044,S1,2,16:50
+R3,Yeshwanthpur ↔ Koramangala,R3_T044,S2,3,16:55
+R3,Yeshwanthpur ↔ Koramangala,R3_T044,S3,4,17:00
+R3,Yeshwanthpur ↔ Koramangala,R3_T045,S8,1,17:00
+R3,Yeshwanthpur ↔ Koramangala,R3_T045,S1,2,17:05
+R3,Yeshwanthpur ↔ Koramangala,R3_T045,S2,3,17:10
+R3,Yeshwanthpur ↔ Koramangala,R3_T045,S3,4,17:15
+R3,Yeshwanthpur ↔ Koramangala,R3_T046,S8,1,17:15
+R3,Yeshwanthpur ↔ Koramangala,R3_T046,S1,2,17:20
+R3,Yeshwanthpur ↔ Koramangala,R3_T046,S2,3,17:25
+R3,Yeshwanthpur ↔ Koramangala,R3_T046,S3,4,17:30
+R3,Yeshwanthpur ↔ Koramangala,R3_T047,S8,1,17:30
+R3,Yeshwanthpur ↔ Koramangala,R3_T047,S1,2,17:35
+R3,Yeshwanthpur ↔ Koramangala,R3_T047,S2,3,17:40
+R3,Yeshwanthpur ↔ Koramangala,R3_T047,S3,4,17:45
+R3,Yeshwanthpur ↔ Koramangala,R3_T048,S8,1,17:45
+R3,Yeshwanthpur ↔ Koramangala,R3_T048,S1,2,17:50
+R3,Yeshwanthpur ↔ Koramangala,R3_T048,S2,3,17:55
+R3,Yeshwanthpur ↔ Koramangala,R3_T048,S3,4,18:00
+R3,Yeshwanthpur ↔ Koramangala,R3_T049,S8,1,18:00
+R3,Yeshwanthpur ↔ Koramangala,R3_T049,S1,2,18:05
+R3,Yeshwanthpur ↔ Koramangala,R3_T049,S2,3,18:10
+R3,Yeshwanthpur ↔ Koramangala,R3_T049,S3,4,18:15
+R3,Yeshwanthpur ↔ Koramangala,R3_T050,S8,1,18:15
+R3,Yeshwanthpur ↔ Koramangala,R3_T050,S1,2,18:20
+R3,Yeshwanthpur ↔ Koramangala,R3_T050,S2,3,18:25
+R3,Yeshwanthpur ↔ Koramangala,R3_T050,S3,4,18:30
+R3,Yeshwanthpur ↔ Koramangala,R3_T051,S8,1,18:30
+R3,Yeshwanthpur ↔ Koramangala,R3_T051,S1,2,18:35
+R3,Yeshwanthpur ↔ Koramangala,R3_T051,S2,3,18:40
+R3,Yeshwanthpur ↔ Koramangala,R3_T051,S3,4,18:45
+R3,Yeshwanthpur ↔ Koramangala,R3_T052,S8,1,18:45
+R3,Yeshwanthpur ↔ Koramangala,R3_T052,S1,2,18:50
+R3,Yeshwanthpur ↔ Koramangala,R3_T052,S2,3,18:55
+R3,Yeshwanthpur ↔ Koramangala,R3_T052,S3,4,19:00
+R3,Yeshwanthpur ↔ Koramangala,R3_T053,S8,1,19:00
+R3,Yeshwanthpur ↔ Koramangala,R3_T053,S1,2,19:05
+R3,Yeshwanthpur ↔ Koramangala,R3_T053,S2,3,19:10
+R3,Yeshwanthpur ↔ Koramangala,R3_T053,S3,4,19:15
+R3,Yeshwanthpur ↔ Koramangala,R3_T054,S8,1,19:15
+R3,Yeshwanthpur ↔ Koramangala,R3_T054,S1,2,19:20
+R3,Yeshwanthpur ↔ Koramangala,R3_T054,S2,3,19:25
+R3,Yeshwanthpur ↔ Koramangala,R3_T054,S3,4,19:30
+R3,Yeshwanthpur ↔ Koramangala,R3_T055,S8,1,19:30
+R3,Yeshwanthpur ↔ Koramangala,R3_T055,S1,2,19:35
+R3,Yeshwanthpur ↔ Koramangala,R3_T055,S2,3,19:40
+R3,Yeshwanthpur ↔ Koramangala,R3_T055,S3,4,19:45
+R3,Yeshwanthpur ↔ Koramangala,R3_T056,S8,1,19:45
+R3,Yeshwanthpur ↔ Koramangala,R3_T056,S1,2,19:50
+R3,Yeshwanthpur ↔ Koramangala,R3_T056,S2,3,19:55
+R3,Yeshwanthpur ↔ Koramangala,R3_T056,S3,4,20:00
+R3,Yeshwanthpur ↔ Koramangala,R3_T057,S8,1,20:00
+R3,Yeshwanthpur ↔ Koramangala,R3_T057,S1,2,20:05
+R3,Yeshwanthpur ↔ Koramangala,R3_T057,S2,3,20:10
+R3,Yeshwanthpur ↔ Koramangala,R3_T057,S3,4,20:15
+R3,Yeshwanthpur ↔ Koramangala,R3_T058,S8,1,20:15
+R3,Yeshwanthpur ↔ Koramangala,R3_T058,S1,2,20:20
+R3,Yeshwanthpur ↔ Koramangala,R3_T058,S2,3,20:25
+R3,Yeshwanthpur ↔ Koramangala,R3_T058,S3,4,20:30
+R3,Yeshwanthpur ↔ Koramangala,R3_T059,S8,1,20:30
+R3,Yeshwanthpur ↔ Koramangala,R3_T059,S1,2,20:35
+R3,Yeshwanthpur ↔ Koramangala,R3_T059,S2,3,20:40
+R3,Yeshwanthpur ↔ Koramangala,R3_T059,S3,4,20:45
+R3,Yeshwanthpur ↔ Koramangala,R3_T060,S8,1,20:45
+R3,Yeshwanthpur ↔ Koramangala,R3_T060,S1,2,20:50
+R3,Yeshwanthpur ↔ Koramangala,R3_T060,S2,3,20:55
+R3,Yeshwanthpur ↔ Koramangala,R3_T060,S3,4,21:00
+R3,Yeshwanthpur ↔ Koramangala,R3_T061,S8,1,21:00
+R3,Yeshwanthpur ↔ Koramangala,R3_T061,S1,2,21:05
+R3,Yeshwanthpur ↔ Koramangala,R3_T061,S2,3,21:10
+R3,Yeshwanthpur ↔ Koramangala,R3_T061,S3,4,21:15
+R3,Yeshwanthpur ↔ Koramangala,R3_T062,S8,1,21:15
+R3,Yeshwanthpur ↔ Koramangala,R3_T062,S1,2,21:20
+R3,Yeshwanthpur ↔ Koramangala,R3_T062,S2,3,21:25
+R3,Yeshwanthpur ↔ Koramangala,R3_T062,S3,4,21:30
+R3,Yeshwanthpur ↔ Koramangala,R3_T063,S8,1,21:30
+R3,Yeshwanthpur ↔ Koramangala,R3_T063,S1,2,21:35
+R3,Yeshwanthpur ↔ Koramangala,R3_T063,S2,3,21:40
+R3,Yeshwanthpur ↔ Koramangala,R3_T063,S3,4,21:45
+R3,Yeshwanthpur ↔ Koramangala,R3_T064,S8,1,21:45
+R3,Yeshwanthpur ↔ Koramangala,R3_T064,S1,2,21:50
+R3,Yeshwanthpur ↔ Koramangala,R3_T064,S2,3,21:55
+R3,Yeshwanthpur ↔ Koramangala,R3_T064,S3,4,22:00
+R3,Yeshwanthpur ↔ Koramangala,R3_T065,S8,1,22:00
+R3,Yeshwanthpur ↔ Koramangala,R3_T065,S1,2,22:05
+R3,Yeshwanthpur ↔ Koramangala,R3_T065,S2,3,22:10
+R3,Yeshwanthpur ↔ Koramangala,R3_T065,S3,4,22:15
+R4,Hebbal ↔ Banashankari,R4_T001,S9,1,06:00
+R4,Hebbal ↔ Banashankari,R4_T001,S8,2,06:05
+R4,Hebbal ↔ Banashankari,R4_T001,S1,3,06:10
+R4,Hebbal ↔ Banashankari,R4_T001,S10,4,06:15
+R4,Hebbal ↔ Banashankari,R4_T002,S9,1,06:15
+R4,Hebbal ↔ Banashankari,R4_T002,S8,2,06:20
+R4,Hebbal ↔ Banashankari,R4_T002,S1,3,06:25
+R4,Hebbal ↔ Banashankari,R4_T002,S10,4,06:30
+R4,Hebbal ↔ Banashankari,R4_T003,S9,1,06:30
+R4,Hebbal ↔ Banashankari,R4_T003,S8,2,06:35
+R4,Hebbal ↔ Banashankari,R4_T003,S1,3,06:40
+R4,Hebbal ↔ Banashankari,R4_T003,S10,4,06:45
+R4,Hebbal ↔ Banashankari,R4_T004,S9,1,06:45
+R4,Hebbal ↔ Banashankari,R4_T004,S8,2,06:50
+R4,Hebbal ↔ Banashankari,R4_T004,S1,3,06:55
+R4,Hebbal ↔ Banashankari,R4_T004,S10,4,07:00
+R4,Hebbal ↔ Banashankari,R4_T005,S9,1,07:00
+R4,Hebbal ↔ Banashankari,R4_T005,S8,2,07:05
+R4,Hebbal ↔ Banashankari,R4_T005,S1,3,07:10
+R4,Hebbal ↔ Banashankari,R4_T005,S10,4,07:15
+R4,Hebbal ↔ Banashankari,R4_T006,S9,1,07:15
+R4,Hebbal ↔ Banashankari,R4_T006,S8,2,07:20
+R4,Hebbal ↔ Banashankari,R4_T006,S1,3,07:25
+R4,Hebbal ↔ Banashankari,R4_T006,S10,4,07:30
+R4,Hebbal ↔ Banashankari,R4_T007,S9,1,07:30
+R4,Hebbal ↔ Banashankari,R4_T007,S8,2,07:35
+R4,Hebbal ↔ Banashankari,R4_T007,S1,3,07:40
+R4,Hebbal ↔ Banashankari,R4_T007,S10,4,07:45
+R4,Hebbal ↔ Banashankari,R4_T008,S9,1,07:45
+R4,Hebbal ↔ Banashankari,R4_T008,S8,2,07:50
+R4,Hebbal ↔ Banashankari,R4_T008,S1,3,07:55
+R4,Hebbal ↔ Banashankari,R4_T008,S10,4,08:00
+R4,Hebbal ↔ Banashankari,R4_T009,S9,1,08:00
+R4,Hebbal ↔ Banashankari,R4_T009,S8,2,08:05
+R4,Hebbal ↔ Banashankari,R4_T009,S1,3,08:10
+R4,Hebbal ↔ Banashankari,R4_T009,S10,4,08:15
+R4,Hebbal ↔ Banashankari,R4_T010,S9,1,08:15
+R4,Hebbal ↔ Banashankari,R4_T010,S8,2,08:20
+R4,Hebbal ↔ Banashankari,R4_T010,S1,3,08:25
+R4,Hebbal ↔ Banashankari,R4_T010,S10,4,08:30
+R4,Hebbal ↔ Banashankari,R4_T011,S9,1,08:30
+R4,Hebbal ↔ Banashankari,R4_T011,S8,2,08:35
+R4,Hebbal ↔ Banashankari,R4_T011,S1,3,08:40
+R4,Hebbal ↔ Banashankari,R4_T011,S10,4,08:45
+R4,Hebbal ↔ Banashankari,R4_T012,S9,1,08:45
+R4,Hebbal ↔ Banashankari,R4_T012,S8,2,08:50
+R4,Hebbal ↔ Banashankari,R4_T012,S1,3,08:55
+R4,Hebbal ↔ Banashankari,R4_T012,S10,4,09:00
+R4,Hebbal ↔ Banashankari,R4_T013,S9,1,09:00
+R4,Hebbal ↔ Banashankari,R4_T013,S8,2,09:05
+R4,Hebbal ↔ Banashankari,R4_T013,S1,3,09:10
+R4,Hebbal ↔ Banashankari,R4_T013,S10,4,09:15
+R4,Hebbal ↔ Banashankari,R4_T014,S9,1,09:15
+R4,Hebbal ↔ Banashankari,R4_T014,S8,2,09:20
+R4,Hebbal ↔ Banashankari,R4_T014,S1,3,09:25
+R4,Hebbal ↔ Banashankari,R4_T014,S10,4,09:30
+R4,Hebbal ↔ Banashankari,R4_T015,S9,1,09:30
+R4,Hebbal ↔ Banashankari,R4_T015,S8,2,09:35
+R4,Hebbal ↔ Banashankari,R4_T015,S1,3,09:40
+R4,Hebbal ↔ Banashankari,R4_T015,S10,4,09:45
+R4,Hebbal ↔ Banashankari,R4_T016,S9,1,09:45
+R4,Hebbal ↔ Banashankari,R4_T016,S8,2,09:50
+R4,Hebbal ↔ Banashankari,R4_T016,S1,3,09:55
+R4,Hebbal ↔ Banashankari,R4_T016,S10,4,10:00
+R4,Hebbal ↔ Banashankari,R4_T017,S9,1,10:00
+R4,Hebbal ↔ Banashankari,R4_T017,S8,2,10:05
+R4,Hebbal ↔ Banashankari,R4_T017,S1,3,10:10
+R4,Hebbal ↔ Banashankari,R4_T017,S10,4,10:15
+R4,Hebbal ↔ Banashankari,R4_T018,S9,1,10:15
+R4,Hebbal ↔ Banashankari,R4_T018,S8,2,10:20
+R4,Hebbal ↔ Banashankari,R4_T018,S1,3,10:25
+R4,Hebbal ↔ Banashankari,R4_T018,S10,4,10:30
+R4,Hebbal ↔ Banashankari,R4_T019,S9,1,10:30
+R4,Hebbal ↔ Banashankari,R4_T019,S8,2,10:35
+R4,Hebbal ↔ Banashankari,R4_T019,S1,3,10:40
+R4,Hebbal ↔ Banashankari,R4_T019,S10,4,10:45
+R4,Hebbal ↔ Banashankari,R4_T020,S9,1,10:45
+R4,Hebbal ↔ Banashankari,R4_T020,S8,2,10:50
+R4,Hebbal ↔ Banashankari,R4_T020,S1,3,10:55
+R4,Hebbal ↔ Banashankari,R4_T020,S10,4,11:00
+R4,Hebbal ↔ Banashankari,R4_T021,S9,1,11:00
+R4,Hebbal ↔ Banashankari,R4_T021,S8,2,11:05
+R4,Hebbal ↔ Banashankari,R4_T021,S1,3,11:10
+R4,Hebbal ↔ Banashankari,R4_T021,S10,4,11:15
+R4,Hebbal ↔ Banashankari,R4_T022,S9,1,11:15
+R4,Hebbal ↔ Banashankari,R4_T022,S8,2,11:20
+R4,Hebbal ↔ Banashankari,R4_T022,S1,3,11:25
+R4,Hebbal ↔ Banashankari,R4_T022,S10,4,11:30
+R4,Hebbal ↔ Banashankari,R4_T023,S9,1,11:30
+R4,Hebbal ↔ Banashankari,R4_T023,S8,2,11:35
+R4,Hebbal ↔ Banashankari,R4_T023,S1,3,11:40
+R4,Hebbal ↔ Banashankari,R4_T023,S10,4,11:45
+R4,Hebbal ↔ Banashankari,R4_T024,S9,1,11:45
+R4,Hebbal ↔ Banashankari,R4_T024,S8,2,11:50
+R4,Hebbal ↔ Banashankari,R4_T024,S1,3,11:55
+R4,Hebbal ↔ Banashankari,R4_T024,S10,4,12:00
+R4,Hebbal ↔ Banashankari,R4_T025,S9,1,12:00
+R4,Hebbal ↔ Banashankari,R4_T025,S8,2,12:05
+R4,Hebbal ↔ Banashankari,R4_T025,S1,3,12:10
+R4,Hebbal ↔ Banashankari,R4_T025,S10,4,12:15
+R4,Hebbal ↔ Banashankari,R4_T026,S9,1,12:15
+R4,Hebbal ↔ Banashankari,R4_T026,S8,2,12:20
+R4,Hebbal ↔ Banashankari,R4_T026,S1,3,12:25
+R4,Hebbal ↔ Banashankari,R4_T026,S10,4,12:30
+R4,Hebbal ↔ Banashankari,R4_T027,S9,1,12:30
+R4,Hebbal ↔ Banashankari,R4_T027,S8,2,12:35
+R4,Hebbal ↔ Banashankari,R4_T027,S1,3,12:40
+R4,Hebbal ↔ Banashankari,R4_T027,S10,4,12:45
+R4,Hebbal ↔ Banashankari,R4_T028,S9,1,12:45
+R4,Hebbal ↔ Banashankari,R4_T028,S8,2,12:50
+R4,Hebbal ↔ Banashankari,R4_T028,S1,3,12:55
+R4,Hebbal ↔ Banashankari,R4_T028,S10,4,13:00
+R4,Hebbal ↔ Banashankari,R4_T029,S9,1,13:00
+R4,Hebbal ↔ Banashankari,R4_T029,S8,2,13:05
+R4,Hebbal ↔ Banashankari,R4_T029,S1,3,13:10
+R4,Hebbal ↔ Banashankari,R4_T029,S10,4,13:15
+R4,Hebbal ↔ Banashankari,R4_T030,S9,1,13:15
+R4,Hebbal ↔ Banashankari,R4_T030,S8,2,13:20
+R4,Hebbal ↔ Banashankari,R4_T030,S1,3,13:25
+R4,Hebbal ↔ Banashankari,R4_T030,S10,4,13:30
+R4,Hebbal ↔ Banashankari,R4_T031,S9,1,13:30
+R4,Hebbal ↔ Banashankari,R4_T031,S8,2,13:35
+R4,Hebbal ↔ Banashankari,R4_T031,S1,3,13:40
+R4,Hebbal ↔ Banashankari,R4_T031,S10,4,13:45
+R4,Hebbal ↔ Banashankari,R4_T032,S9,1,13:45
+R4,Hebbal ↔ Banashankari,R4_T032,S8,2,13:50
+R4,Hebbal ↔ Banashankari,R4_T032,S1,3,13:55
+R4,Hebbal ↔ Banashankari,R4_T032,S10,4,14:00
+R4,Hebbal ↔ Banashankari,R4_T033,S9,1,14:00
+R4,Hebbal ↔ Banashankari,R4_T033,S8,2,14:05
+R4,Hebbal ↔ Banashankari,R4_T033,S1,3,14:10
+R4,Hebbal ↔ Banashankari,R4_T033,S10,4,14:15
+R4,Hebbal ↔ Banashankari,R4_T034,S9,1,14:15
+R4,Hebbal ↔ Banashankari,R4_T034,S8,2,14:20
+R4,Hebbal ↔ Banashankari,R4_T034,S1,3,14:25
+R4,Hebbal ↔ Banashankari,R4_T034,S10,4,14:30
+R4,Hebbal ↔ Banashankari,R4_T035,S9,1,14:30
+R4,Hebbal ↔ Banashankari,R4_T035,S8,2,14:35
+R4,Hebbal ↔ Banashankari,R4_T035,S1,3,14:40
+R4,Hebbal ↔ Banashankari,R4_T035,S10,4,14:45
+R4,Hebbal ↔ Banashankari,R4_T036,S9,1,14:45
+R4,Hebbal ↔ Banashankari,R4_T036,S8,2,14:50
+R4,Hebbal ↔ Banashankari,R4_T036,S1,3,14:55
+R4,Hebbal ↔ Banashankari,R4_T036,S10,4,15:00
+R4,Hebbal ↔ Banashankari,R4_T037,S9,1,15:00
+R4,Hebbal ↔ Banashankari,R4_T037,S8,2,15:05
+R4,Hebbal ↔ Banashankari,R4_T037,S1,3,15:10
+R4,Hebbal ↔ Banashankari,R4_T037,S10,4,15:15
+R4,Hebbal ↔ Banashankari,R4_T038,S9,1,15:15
+R4,Hebbal ↔ Banashankari,R4_T038,S8,2,15:20
+R4,Hebbal ↔ Banashankari,R4_T038,S1,3,15:25
+R4,Hebbal ↔ Banashankari,R4_T038,S10,4,15:30
+R4,Hebbal ↔ Banashankari,R4_T039,S9,1,15:30
+R4,Hebbal ↔ Banashankari,R4_T039,S8,2,15:35
+R4,Hebbal ↔ Banashankari,R4_T039,S1,3,15:40
+R4,Hebbal ↔ Banashankari,R4_T039,S10,4,15:45
+R4,Hebbal ↔ Banashankari,R4_T040,S9,1,15:45
+R4,Hebbal ↔ Banashankari,R4_T040,S8,2,15:50
+R4,Hebbal ↔ Banashankari,R4_T040,S1,3,15:55
+R4,Hebbal ↔ Banashankari,R4_T040,S10,4,16:00
+R4,Hebbal ↔ Banashankari,R4_T041,S9,1,16:00
+R4,Hebbal ↔ Banashankari,R4_T041,S8,2,16:05
+R4,Hebbal ↔ Banashankari,R4_T041,S1,3,16:10
+R4,Hebbal ↔ Banashankari,R4_T041,S10,4,16:15
+R4,Hebbal ↔ Banashankari,R4_T042,S9,1,16:15
+R4,Hebbal ↔ Banashankari,R4_T042,S8,2,16:20
+R4,Hebbal ↔ Banashankari,R4_T042,S1,3,16:25
+R4,Hebbal ↔ Banashankari,R4_T042,S10,4,16:30
+R4,Hebbal ↔ Banashankari,R4_T043,S9,1,16:30
+R4,Hebbal ↔ Banashankari,R4_T043,S8,2,16:35
+R4,Hebbal ↔ Banashankari,R4_T043,S1,3,16:40
+R4,Hebbal ↔ Banashankari,R4_T043,S10,4,16:45
+R4,Hebbal ↔ Banashankari,R4_T044,S9,1,16:45
+R4,Hebbal ↔ Banashankari,R4_T044,S8,2,16:50
+R4,Hebbal ↔ Banashankari,R4_T044,S1,3,16:55
+R4,Hebbal ↔ Banashankari,R4_T044,S10,4,17:00
+R4,Hebbal ↔ Banashankari,R4_T045,S9,1,17:00
+R4,Hebbal ↔ Banashankari,R4_T045,S8,2,17:05
+R4,Hebbal ↔ Banashankari,R4_T045,S1,3,17:10
+R4,Hebbal ↔ Banashankari,R4_T045,S10,4,17:15
+R4,Hebbal ↔ Banashankari,R4_T046,S9,1,17:15
+R4,Hebbal ↔ Banashankari,R4_T046,S8,2,17:20
+R4,Hebbal ↔ Banashankari,R4_T046,S1,3,17:25
+R4,Hebbal ↔ Banashankari,R4_T046,S10,4,17:30
+R4,Hebbal ↔ Banashankari,R4_T047,S9,1,17:30
+R4,Hebbal ↔ Banashankari,R4_T047,S8,2,17:35
+R4,Hebbal ↔ Banashankari,R4_T047,S1,3,17:40
+R4,Hebbal ↔ Banashankari,R4_T047,S10,4,17:45
+R4,Hebbal ↔ Banashankari,R4_T048,S9,1,17:45
+R4,Hebbal ↔ Banashankari,R4_T048,S8,2,17:50
+R4,Hebbal ↔ Banashankari,R4_T048,S1,3,17:55
+R4,Hebbal ↔ Banashankari,R4_T048,S10,4,18:00
+R4,Hebbal ↔ Banashankari,R4_T049,S9,1,18:00
+R4,Hebbal ↔ Banashankari,R4_T049,S8,2,18:05
+R4,Hebbal ↔ Banashankari,R4_T049,S1,3,18:10
+R4,Hebbal ↔ Banashankari,R4_T049,S10,4,18:15
+R4,Hebbal ↔ Banashankari,R4_T050,S9,1,18:15
+R4,Hebbal ↔ Banashankari,R4_T050,S8,2,18:20
+R4,Hebbal ↔ Banashankari,R4_T050,S1,3,18:25
+R4,Hebbal ↔ Banashankari,R4_T050,S10,4,18:30
+R4,Hebbal ↔ Banashankari,R4_T051,S9,1,18:30
+R4,Hebbal ↔ Banashankari,R4_T051,S8,2,18:35
+R4,Hebbal ↔ Banashankari,R4_T051,S1,3,18:40
+R4,Hebbal ↔ Banashankari,R4_T051,S10,4,18:45
+R4,Hebbal ↔ Banashankari,R4_T052,S9,1,18:45
+R4,Hebbal ↔ Banashankari,R4_T052,S8,2,18:50
+R4,Hebbal ↔ Banashankari,R4_T052,S1,3,18:55
+R4,Hebbal ↔ Banashankari,R4_T052,S10,4,19:00
+R4,Hebbal ↔ Banashankari,R4_T053,S9,1,19:00
+R4,Hebbal ↔ Banashankari,R4_T053,S8,2,19:05
+R4,Hebbal ↔ Banashankari,R4_T053,S1,3,19:10
+R4,Hebbal ↔ Banashankari,R4_T053,S10,4,19:15
+R4,Hebbal ↔ Banashankari,R4_T054,S9,1,19:15
+R4,Hebbal ↔ Banashankari,R4_T054,S8,2,19:20
+R4,Hebbal ↔ Banashankari,R4_T054,S1,3,19:25
+R4,Hebbal ↔ Banashankari,R4_T054,S10,4,19:30
+R4,Hebbal ↔ Banashankari,R4_T055,S9,1,19:30
+R4,Hebbal ↔ Banashankari,R4_T055,S8,2,19:35
+R4,Hebbal ↔ Banashankari,R4_T055,S1,3,19:40
+R4,Hebbal ↔ Banashankari,R4_T055,S10,4,19:45
+R4,Hebbal ↔ Banashankari,R4_T056,S9,1,19:45
+R4,Hebbal ↔ Banashankari,R4_T056,S8,2,19:50
+R4,Hebbal ↔ Banashankari,R4_T056,S1,3,19:55
+R4,Hebbal ↔ Banashankari,R4_T056,S10,4,20:00
+R4,Hebbal ↔ Banashankari,R4_T057,S9,1,20:00
+R4,Hebbal ↔ Banashankari,R4_T057,S8,2,20:05
+R4,Hebbal ↔ Banashankari,R4_T057,S1,3,20:10
+R4,Hebbal ↔ Banashankari,R4_T057,S10,4,20:15
+R4,Hebbal ↔ Banashankari,R4_T058,S9,1,20:15
+R4,Hebbal ↔ Banashankari,R4_T058,S8,2,20:20
+R4,Hebbal ↔ Banashankari,R4_T058,S1,3,20:25
+R4,Hebbal ↔ Banashankari,R4_T058,S10,4,20:30
+R4,Hebbal ↔ Banashankari,R4_T059,S9,1,20:30
+R4,Hebbal ↔ Banashankari,R4_T059,S8,2,20:35
+R4,Hebbal ↔ Banashankari,R4_T059,S1,3,20:40
+R4,Hebbal ↔ Banashankari,R4_T059,S10,4,20:45
+R4,Hebbal ↔ Banashankari,R4_T060,S9,1,20:45
+R4,Hebbal ↔ Banashankari,R4_T060,S8,2,20:50
+R4,Hebbal ↔ Banashankari,R4_T060,S1,3,20:55
+R4,Hebbal ↔ Banashankari,R4_T060,S10,4,21:00
+R4,Hebbal ↔ Banashankari,R4_T061,S9,1,21:00
+R4,Hebbal ↔ Banashankari,R4_T061,S8,2,21:05
+R4,Hebbal ↔ Banashankari,R4_T061,S1,3,21:10
+R4,Hebbal ↔ Banashankari,R4_T061,S10,4,21:15
+R4,Hebbal ↔ Banashankari,R4_T062,S9,1,21:15
+R4,Hebbal ↔ Banashankari,R4_T062,S8,2,21:20
+R4,Hebbal ↔ Banashankari,R4_T062,S1,3,21:25
+R4,Hebbal ↔ Banashankari,R4_T062,S10,4,21:30
+R4,Hebbal ↔ Banashankari,R4_T063,S9,1,21:30
+R4,Hebbal ↔ Banashankari,R4_T063,S8,2,21:35
+R4,Hebbal ↔ Banashankari,R4_T063,S1,3,21:40
+R4,Hebbal ↔ Banashankari,R4_T063,S10,4,21:45
+R4,Hebbal ↔ Banashankari,R4_T064,S9,1,21:45
+R4,Hebbal ↔ Banashankari,R4_T064,S8,2,21:50
+R4,Hebbal ↔ Banashankari,R4_T064,S1,3,21:55
+R4,Hebbal ↔ Banashankari,R4_T064,S10,4,22:00
+R4,Hebbal ↔ Banashankari,R4_T065,S9,1,22:00
+R4,Hebbal ↔ Banashankari,R4_T065,S8,2,22:05
+R4,Hebbal ↔ Banashankari,R4_T065,S1,3,22:10
+R4,Hebbal ↔ Banashankari,R4_T065,S10,4,22:15

@@ -1,0 +1,926 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smart Transport OS</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"/>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+<style>
+:root {
+  --bg: #090d14;
+  --surface: #0f1520;
+  --surface2: #161e2e;
+  --border: #1e2d45;
+  --accent: #00e5ff;
+  --accent2: #ff6b35;
+  --accent3: #7c3aed;
+  --green: #00ff88;
+  --yellow: #ffd600;
+  --red: #ff3d57;
+  --text: #e8f0fe;
+  --muted: #5a7a9e;
+  --font-head: 'Syne', sans-serif;
+  --font-mono: 'Space Mono', monospace;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-mono);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+/* ── Scanline overlay ── */
+body::before {
+  content: '';
+  position: fixed; inset: 0;
+  background: repeating-linear-gradient(0deg, transparent, transparent 2px, rgba(0,229,255,0.012) 2px, rgba(0,229,255,0.012) 4px);
+  pointer-events: none; z-index: 9999;
+}
+
+/* ── HEADER ── */
+header {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 16px 32px;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  position: sticky; top: 0; z-index: 100;
+}
+
+.logo {
+  display: flex; align-items: center; gap: 12px;
+}
+.logo-icon {
+  width: 36px; height: 36px;
+  background: linear-gradient(135deg, var(--accent), var(--accent3));
+  border-radius: 8px;
+  display: flex; align-items: center; justify-content: center;
+  font-size: 18px;
+}
+.logo h1 {
+  font-family: var(--font-head);
+  font-size: 20px; font-weight: 800;
+  letter-spacing: -0.5px;
+}
+.logo span { color: var(--accent); }
+
+.header-stats {
+  display: flex; gap: 24px;
+}
+.hstat {
+  text-align: right;
+}
+.hstat-val {
+  font-size: 18px; font-weight: 700; color: var(--accent);
+  font-family: var(--font-head);
+}
+.hstat-label { font-size: 10px; color: var(--muted); text-transform: uppercase; letter-spacing: 1px; }
+
+.live-badge {
+  display: flex; align-items: center; gap: 6px;
+  background: rgba(0,255,136,0.1);
+  border: 1px solid rgba(0,255,136,0.3);
+  padding: 6px 12px; border-radius: 20px;
+  font-size: 11px; color: var(--green);
+  text-transform: uppercase; letter-spacing: 1px;
+}
+.pulse {
+  width: 8px; height: 8px;
+  background: var(--green); border-radius: 50%;
+  animation: pulse 1.5s ease infinite;
+}
+@keyframes pulse {
+  0%,100% { transform: scale(1); opacity: 1; }
+  50% { transform: scale(1.5); opacity: 0.5; }
+}
+
+/* ── LAYOUT ── */
+.app { display: grid; grid-template-columns: 320px 1fr; min-height: calc(100vh - 65px); }
+
+/* ── SIDEBAR ── */
+.sidebar {
+  background: var(--surface);
+  border-right: 1px solid var(--border);
+  overflow-y: auto;
+  padding: 20px 16px;
+  display: flex; flex-direction: column; gap: 16px;
+}
+
+.section-title {
+  font-family: var(--font-head);
+  font-size: 11px; font-weight: 600;
+  text-transform: uppercase; letter-spacing: 2px;
+  color: var(--muted);
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--border);
+  margin-bottom: 4px;
+}
+
+/* ── CARDS ── */
+.card {
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 16px;
+}
+.card-title {
+  font-family: var(--font-head);
+  font-size: 13px; font-weight: 600;
+  color: var(--text);
+  margin-bottom: 12px;
+  display: flex; align-items: center; gap: 8px;
+}
+.card-icon { font-size: 16px; }
+
+/* ── FORM ELEMENTS ── */
+label {
+  display: block; font-size: 11px; color: var(--muted);
+  text-transform: uppercase; letter-spacing: 1px; margin-bottom: 4px; margin-top: 10px;
+}
+select, input[type=range], input[type=number] {
+  width: 100%; background: var(--bg);
+  border: 1px solid var(--border); border-radius: 6px;
+  color: var(--text); padding: 8px 10px; font-family: var(--font-mono);
+  font-size: 12px; outline: none;
+}
+select:focus, input:focus { border-color: var(--accent); }
+
+input[type=range] {
+  padding: 4px 0; cursor: pointer;
+  accent-color: var(--accent);
+}
+
+.range-val {
+  font-size: 13px; color: var(--accent); font-weight: 700;
+  text-align: right; margin-top: 2px;
+}
+
+.btn {
+  width: 100%; padding: 10px;
+  background: linear-gradient(135deg, var(--accent), #0097a7);
+  border: none; border-radius: 8px;
+  color: #000; font-family: var(--font-mono);
+  font-size: 12px; font-weight: 700;
+  cursor: pointer; margin-top: 12px;
+  text-transform: uppercase; letter-spacing: 1px;
+  transition: opacity 0.2s, transform 0.1s;
+}
+.btn:hover { opacity: 0.9; }
+.btn:active { transform: scale(0.98); }
+.btn.orange { background: linear-gradient(135deg, var(--accent2), #e64a19); color: #fff; }
+
+/* ── DELAY RESULT ── */
+.delay-result {
+  margin-top: 12px; padding: 12px;
+  background: var(--bg); border-radius: 8px;
+  border: 1px solid var(--border);
+  display: none;
+}
+.delay-num {
+  font-family: var(--font-head); font-size: 36px; font-weight: 800;
+  line-height: 1;
+}
+.delay-unit { font-size: 12px; color: var(--muted); }
+.delay-badge {
+  display: inline-block; padding: 3px 10px; border-radius: 12px;
+  font-size: 11px; font-weight: 700; margin-top: 6px;
+  text-transform: uppercase; letter-spacing: 1px;
+}
+.on-time   { background: rgba(0,255,136,0.15); color: var(--green); }
+.minor     { background: rgba(255,214,0,0.15); color: var(--yellow); }
+.moderate  { background: rgba(255,107,53,0.15); color: var(--accent2); }
+.major     { background: rgba(255,61,87,0.15);  color: var(--red); }
+
+/* ── ROUTE RESULT ── */
+.route-result { margin-top: 12px; display: none; }
+.route-path {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 4px;
+  padding: 10px; background: var(--bg);
+  border: 1px solid var(--border); border-radius: 8px;
+  font-size: 11px; line-height: 1.6;
+}
+.route-stop {
+  background: rgba(0,229,255,0.1);
+  border: 1px solid rgba(0,229,255,0.3);
+  border-radius: 4px; padding: 2px 7px;
+  color: var(--accent); font-weight: 700;
+}
+.route-arrow { color: var(--muted); font-size: 14px; }
+.route-meta {
+  display: flex; gap: 8px; margin-top: 8px; flex-wrap: wrap;
+}
+.rmeta-chip {
+  flex: 1; min-width: 80px; padding: 8px;
+  background: var(--bg); border: 1px solid var(--border);
+  border-radius: 6px; text-align: center;
+}
+.rmeta-val { font-size: 16px; font-weight: 700; color: var(--accent); font-family: var(--font-head); }
+.rmeta-lbl { font-size: 10px; color: var(--muted); margin-top: 2px; }
+
+/* ── VEHICLE LIST ── */
+.vehicle-list { display: flex; flex-direction: column; gap: 6px; max-height: 220px; overflow-y: auto; }
+.v-item {
+  display: flex; align-items: center; justify-content: space-between;
+  padding: 8px 10px;
+  background: var(--bg); border: 1px solid var(--border);
+  border-radius: 6px; cursor: pointer; transition: border-color 0.2s;
+}
+.v-item:hover { border-color: var(--accent); }
+.v-left { display: flex; align-items: center; gap: 8px; }
+.v-icon { font-size: 16px; }
+.v-id   { font-size: 12px; font-weight: 700; }
+.v-route { font-size: 10px; color: var(--muted); }
+.v-status { font-size: 10px; padding: 2px 8px; border-radius: 10px; font-weight: 700; }
+.v-on-time { background: rgba(0,255,136,0.15); color: var(--green); }
+.v-delayed  { background: rgba(255,61,87,0.15);  color: var(--red); }
+
+/* ── MAIN CONTENT ── */
+.main {
+  display: flex; flex-direction: column;
+  overflow-y: auto;
+}
+
+/* ── TABS ── */
+.tabs {
+  display: flex; gap: 0;
+  background: var(--surface);
+  border-bottom: 1px solid var(--border);
+  padding: 0 24px;
+}
+.tab {
+  padding: 14px 20px; cursor: pointer;
+  font-size: 12px; text-transform: uppercase; letter-spacing: 1px;
+  color: var(--muted); border-bottom: 2px solid transparent;
+  transition: all 0.2s; font-family: var(--font-mono);
+}
+.tab:hover { color: var(--text); }
+.tab.active { color: var(--accent); border-bottom-color: var(--accent); }
+
+.tab-content { display: none; flex: 1; padding: 24px; }
+.tab-content.active { display: block; }
+
+/* ── MAP ── */
+#map {
+  width: 100%; height: 520px;
+  border-radius: 12px; overflow: hidden;
+  border: 1px solid var(--border);
+}
+
+/* ── ANALYTICS GRID ── */
+.analytics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.chart-card {
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  border-radius: 12px; padding: 20px;
+}
+.chart-title {
+  font-family: var(--font-head); font-size: 14px; font-weight: 600;
+  margin-bottom: 16px; color: var(--text);
+}
+canvas { max-height: 220px; }
+
+/* ── METRICS TABLE ── */
+.metrics-card {
+  background: var(--surface2);
+  border: 1px solid var(--border);
+  border-radius: 12px; padding: 20px; margin-bottom: 20px;
+}
+.metrics-title {
+  font-family: var(--font-head); font-size: 15px; font-weight: 700;
+  margin-bottom: 16px;
+  display: flex; align-items: center; gap: 8px;
+}
+.metrics-grid {
+  display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 12px;
+}
+.metric-box {
+  background: var(--bg); border: 1px solid var(--border);
+  border-radius: 8px; padding: 14px; text-align: center;
+}
+.metric-val {
+  font-family: var(--font-head); font-size: 28px; font-weight: 800;
+  color: var(--accent);
+}
+.metric-lbl { font-size: 11px; color: var(--muted); margin-top: 4px; text-transform: uppercase; letter-spacing: 1px; }
+.metric-sub { font-size: 10px; color: var(--muted); margin-top: 2px; }
+
+/* ── TIMETABLE ── */
+.tt-table {
+  width: 100%; border-collapse: collapse;
+  font-size: 12px;
+}
+.tt-table th {
+  padding: 10px 12px; background: var(--surface);
+  color: var(--muted); text-align: left;
+  font-size: 10px; text-transform: uppercase; letter-spacing: 1px;
+  border-bottom: 1px solid var(--border);
+}
+.tt-table td {
+  padding: 9px 12px; border-bottom: 1px solid rgba(30,45,69,0.5);
+}
+.tt-table tr:hover td { background: rgba(0,229,255,0.03); }
+.demand-peak     { color: var(--red);    font-weight: 700; }
+.demand-high     { color: var(--accent2); font-weight: 700; }
+.demand-moderate { color: var(--yellow); }
+.demand-low      { color: var(--muted); }
+
+/* ── SCROLLBAR ── */
+::-webkit-scrollbar { width: 4px; height: 4px; }
+::-webkit-scrollbar-track { background: var(--bg); }
+::-webkit-scrollbar-thumb { background: var(--border); border-radius: 2px; }
+
+/* ── LOADER ── */
+.loader {
+  display: inline-block; width: 14px; height: 14px;
+  border: 2px solid var(--border); border-top-color: var(--accent);
+  border-radius: 50%; animation: spin 0.7s linear infinite;
+}
+@keyframes spin { to { transform: rotate(360deg); } }
+
+.error-msg { color: var(--red); font-size: 12px; margin-top: 8px; }
+</style>
+</head>
+
+<body>
+
+<!-- ── HEADER ── -->
+<header>
+  <div class="logo">
+    <div class="logo-icon">🚌</div>
+    <h1>Smart<span>Transport</span> OS</h1>
+  </div>
+  <div class="header-stats">
+    <div class="hstat">
+      <div class="hstat-val" id="hVehicles">—</div>
+      <div class="hstat-label">Vehicles Live</div>
+    </div>
+    <div class="hstat">
+      <div class="hstat-val" id="hRoutes">4</div>
+      <div class="hstat-label">Routes</div>
+    </div>
+    <div class="hstat">
+      <div class="hstat-val" id="hStops">10</div>
+      <div class="hstat-label">Stops</div>
+    </div>
+  </div>
+  <div class="live-badge"><div class="pulse"></div>Live Tracking</div>
+</header>
+
+<div class="app">
+
+  <!-- ── SIDEBAR ── -->
+  <aside class="sidebar">
+
+    <!-- Delay Predictor -->
+    <div>
+      <div class="section-title">🔮 Delay Predictor</div>
+      <div class="card">
+        <label>Hour of Day</label>
+        <input type="range" id="dpHour" min="0" max="23" value="8" oninput="document.getElementById('dpHourVal').textContent=this.value+':00'">
+        <div class="range-val" id="dpHourVal">8:00</div>
+
+        <label>Day of Week</label>
+        <select id="dpDay">
+          <option value="0">Monday</option><option value="1">Tuesday</option>
+          <option value="2">Wednesday</option><option value="3">Thursday</option>
+          <option value="4">Friday</option><option value="5">Saturday</option>
+          <option value="6">Sunday</option>
+        </select>
+
+        <label>Congestion Level</label>
+        <input type="range" id="dpCong" min="0" max="1" step="0.05" value="0.5" oninput="document.getElementById('dpCongVal').textContent=(this.value*100).toFixed(0)+'%'">
+        <div class="range-val" id="dpCongVal">50%</div>
+
+        <label>Avg Passengers at Stop</label>
+        <input type="range" id="dpDemand" min="10" max="200" value="80" oninput="document.getElementById('dpDemandVal').textContent=this.value">
+        <div class="range-val" id="dpDemandVal">80</div>
+
+        <button class="btn" onclick="predictDelay()">Predict Delay</button>
+
+        <div class="delay-result" id="delayResult">
+          <div class="delay-num" id="delayNum">—</div>
+          <div class="delay-unit">minutes predicted delay</div>
+          <div class="delay-badge" id="delayBadge">—</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Route Optimizer -->
+    <div>
+      <div class="section-title">🗺 Route Optimizer</div>
+      <div class="card">
+        <label>From Stop</label>
+        <select id="routeSrc"></select>
+        <label>To Stop</label>
+        <select id="routeDst"></select>
+        <button class="btn orange" onclick="optimizeRoute()">Find Optimal Route</button>
+
+        <div class="route-result" id="routeResult">
+          <div class="route-path" id="routePath"></div>
+          <div class="route-meta" id="routeMeta"></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Live Vehicles -->
+    <div>
+      <div class="section-title">🚍 Live Vehicles</div>
+      <div class="vehicle-list" id="vehicleList">
+        <div style="color:var(--muted);font-size:12px;text-align:center;padding:20px">Loading...</div>
+      </div>
+    </div>
+
+  </aside>
+
+  <!-- ── MAIN ── -->
+  <main class="main">
+
+    <div class="tabs">
+      <div class="tab active" onclick="switchTab('map',this)">🗺 Live Map</div>
+      <div class="tab" onclick="switchTab('analytics',this)">📊 Analytics</div>
+      <div class="tab" onclick="switchTab('timetable',this)">🗓 Timetable</div>
+      <div class="tab" onclick="switchTab('metrics',this)">🧠 ML Metrics</div>
+    </div>
+
+    <!-- MAP TAB -->
+    <div class="tab-content active" id="tab-map">
+      <div id="map"></div>
+    </div>
+
+    <!-- ANALYTICS TAB -->
+    <div class="tab-content" id="tab-analytics">
+      <div class="analytics-grid">
+        <div class="chart-card">
+          <div class="chart-title">📈 Hourly Demand Pattern</div>
+          <canvas id="demandChart"></canvas>
+        </div>
+        <div class="chart-card">
+          <div class="chart-title">🏙 Busiest Stops</div>
+          <canvas id="stopsChart"></canvas>
+        </div>
+        <div class="chart-card">
+          <div class="chart-title">🚦 Weekday vs Weekend Demand</div>
+          <canvas id="compareChart"></canvas>
+        </div>
+        <div class="chart-card">
+          <div class="chart-title">⏰ Peak Hours</div>
+          <canvas id="peakChart"></canvas>
+        </div>
+      </div>
+    </div>
+
+    <!-- TIMETABLE TAB -->
+    <div class="tab-content" id="tab-timetable">
+      <div class="card" style="margin-bottom:16px">
+        <div class="card-title"><span class="card-icon">🗓</span>Optimized Timetable Generator</div>
+        <label>Select Route</label>
+        <select id="ttRoute" style="width:300px">
+          <option value="R1">R1 – Central ↔ Whitefield</option>
+          <option value="R2">R2 – Central ↔ Electronic City</option>
+          <option value="R3">R3 – Yeshwanthpur ↔ Koramangala</option>
+          <option value="R4">R4 – Hebbal ↔ Banashankari</option>
+        </select>
+        <button class="btn" style="width:auto;padding:10px 24px;margin-top:10px" onclick="loadTimetable()">Generate Timetable</button>
+      </div>
+      <div class="card" style="overflow-x:auto">
+        <table class="tt-table" id="ttTable">
+          <thead>
+            <tr>
+              <th>Time Range</th>
+              <th>Demand Level</th>
+              <th>Frequency (min)</th>
+              <th>Buses/Hour</th>
+            </tr>
+          </thead>
+          <tbody id="ttBody"><tr><td colspan="4" style="color:var(--muted);text-align:center;padding:30px">Select a route and generate timetable</td></tr></tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- ML METRICS TAB -->
+    <div class="tab-content" id="tab-metrics">
+      <div class="metrics-card" id="metricsContent">
+        <div class="metrics-title">🧠 Loading ML Model Metrics...</div>
+      </div>
+    </div>
+
+  </main>
+</div>
+
+<script>
+const API = "http://localhost:5000/api";
+
+// ── LEAFLET MAP SETUP ──
+const map = L.map("map").setView([12.9716, 77.5946], 12);
+L.tileLayer("https://{s}.basemaps.cartocdn.com/dark_all/{z}/{x}/{y}{r}.png", {
+  attribution: "© OpenStreetMap © Carto", maxZoom: 18
+}).addTo(map);
+
+const vehicleMarkers = {};
+const stopMarkers    = {};
+
+function makeBusIcon(status) {
+  const color = status === "Delayed" ? "#ff3d57" : "#00e5ff";
+  return L.divIcon({
+    html: `<div style="background:${color};width:10px;height:10px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 8px ${color}"></div>`,
+    iconSize: [14,14], iconAnchor: [7,7], className: ""
+  });
+}
+function makeStopIcon() {
+  return L.divIcon({
+    html: `<div style="background:#161e2e;width:10px;height:10px;border-radius:50%;border:2px solid #5a7a9e"></div>`,
+    iconSize: [10,10], iconAnchor: [5,5], className: ""
+  });
+}
+
+// ── STOPS ──
+// Hardcoded stops so dropdowns always work instantly
+const HARDCODED_STOPS = [
+  {stop_id:"S1",  name:"Central Station", lat:12.9780, lon:77.5650},
+  {stop_id:"S2",  name:"MG Road",         lat:12.9756, lon:77.6097},
+  {stop_id:"S3",  name:"Koramangala",     lat:12.9352, lon:77.6245},
+  {stop_id:"S4",  name:"Indiranagar",     lat:12.9784, lon:77.6408},
+  {stop_id:"S5",  name:"Whitefield",      lat:12.9698, lon:77.7499},
+  {stop_id:"S6",  name:"Electronic City", lat:12.8458, lon:77.6603},
+  {stop_id:"S7",  name:"Jayanagar",       lat:12.9252, lon:77.5935},
+  {stop_id:"S8",  name:"Yeshwanthpur",    lat:13.0215, lon:77.5540},
+  {stop_id:"S9",  name:"Hebbal",          lat:13.0353, lon:77.5975},
+  {stop_id:"S10", name:"Banashankari",    lat:12.9256, lon:77.5462},
+];
+
+function populateDropdowns(stops) {
+  const src = document.getElementById("routeSrc");
+  const dst = document.getElementById("routeDst");
+  const prevSrc = src.value, prevDst = dst.value;
+  src.innerHTML = ""; dst.innerHTML = "";
+  stops.forEach(s => {
+    src.add(new Option(`${s.stop_id} – ${s.name}`, s.stop_id));
+    dst.add(new Option(`${s.stop_id} – ${s.name}`, s.stop_id));
+  });
+  src.value = prevSrc || "S1";
+  dst.value = prevDst || "S5";
+  if (src.value === dst.value) dst.value = stops.find(s => s.stop_id !== src.value)?.stop_id || stops[1].stop_id;
+}
+
+async function loadStops() {
+  // Step 1: populate dropdowns immediately from hardcoded data
+  populateDropdowns(HARDCODED_STOPS);
+
+  // Step 2: add stop markers to map
+  HARDCODED_STOPS.forEach(s => {
+    if (!stopMarkers[s.stop_id]) {
+      const m = L.marker([s.lat, s.lon], {icon: makeStopIcon()}).addTo(map);
+      m.bindPopup(`<b>${s.name}</b><br><small>${s.stop_id}</small>`);
+      stopMarkers[s.stop_id] = m;
+    }
+  });
+
+  // Step 3: try to sync with live API (non-critical)
+  try {
+    const r = await fetch(`${API}/stops`);
+    const d = await r.json();
+    if (d.stops && d.stops.length > 0) {
+      populateDropdowns(d.stops);
+    }
+  } catch(e) { console.log("Using local stop data"); }
+}
+
+// ── VEHICLES ──
+async function loadVehicles() {
+  try {
+    const r = await fetch(`${API}/vehicles`);
+    const d = await r.json();
+    document.getElementById("hVehicles").textContent = d.count;
+
+    const list = document.getElementById("vehicleList");
+    list.innerHTML = "";
+
+    d.vehicles.forEach(v => {
+      // Update or create marker
+      if (vehicleMarkers[v.vehicle_id]) {
+        vehicleMarkers[v.vehicle_id].setLatLng([v.lat, v.lon]);
+        vehicleMarkers[v.vehicle_id].setIcon(makeBusIcon(v.status));
+      } else {
+        const m = L.marker([v.lat, v.lon], {icon: makeBusIcon(v.status)}).addTo(map);
+        m.bindPopup(`<b>${v.vehicle_id}</b><br>Route: ${v.route_id}<br>Speed: ${v.speed_kmh} km/h<br>Status: ${v.status}`);
+        vehicleMarkers[v.vehicle_id] = m;
+      }
+
+      // Sidebar item
+      const isDelayed = v.status === "Delayed";
+      list.innerHTML += `
+        <div class="v-item" onclick="flyToVehicle('${v.vehicle_id}')">
+          <div class="v-left">
+            <span class="v-icon">🚌</span>
+            <div>
+              <div class="v-id">${v.vehicle_id}</div>
+              <div class="v-route">${v.route_id} · ${v.speed_kmh} km/h</div>
+            </div>
+          </div>
+          <span class="v-status ${isDelayed ? 'v-delayed' : 'v-on-time'}">${v.status}</span>
+        </div>`;
+    });
+  } catch(e) {
+    document.getElementById("vehicleList").innerHTML = `<div class="error-msg">⚠ Backend not running</div>`;
+  }
+}
+
+function flyToVehicle(id) {
+  const m = vehicleMarkers[id];
+  if (m) { map.flyTo(m.getLatLng(), 15); m.openPopup(); }
+}
+
+// ── DELAY PREDICTION ──
+async function predictDelay() {
+  const hour      = +document.getElementById("dpHour").value;
+  const dow       = +document.getElementById("dpDay").value;
+  const cong      = +document.getElementById("dpCong").value;
+  const demand    = +document.getElementById("dpDemand").value;
+  const isWeekend = dow >= 5 ? 1 : 0;
+
+  const res = document.getElementById("delayResult");
+  res.style.display = "block";
+  document.getElementById("delayNum").textContent = "…";
+
+  try {
+    const r = await fetch(`${API}/predict-delay`, {
+      method: "POST", headers: {"Content-Type":"application/json"},
+      body: JSON.stringify({hour, day_of_week:dow, is_weekend:isWeekend, congestion_index:cong, avg_demand:demand})
+    });
+    const d = await r.json();
+    document.getElementById("delayNum").textContent = d.predicted_delay;
+    const badge = document.getElementById("delayBadge");
+    badge.textContent = d.severity;
+    badge.className = "delay-badge " + ({
+      "On Time":"on-time","Minor Delay":"minor","Moderate Delay":"moderate","Major Delay":"major"
+    }[d.severity] || "minor");
+  } catch(e) {
+    document.getElementById("delayNum").textContent = "ERR";
+  }
+}
+
+// ── ROUTE OPTIMIZER ──
+let routeLine = null;
+async function optimizeRoute() {
+  const src = document.getElementById("routeSrc").value;
+  const dst = document.getElementById("routeDst").value;
+
+  // Validate selection
+  if (!src || !dst) {
+    showRouteError("Please select both source and destination stops.");
+    return;
+  }
+  if (src === dst) {
+    showRouteError("Source and destination must be different stops.");
+    return;
+  }
+
+  // Show loading state
+  const btn = document.querySelector(".btn.orange");
+  btn.textContent = "Finding Route...";
+  btn.disabled = true;
+
+  try {
+    const r = await fetch(`${API}/optimize-route`, {
+      method: "POST",
+      headers: {"Content-Type": "application/json"},
+      body: JSON.stringify({source_id: src, dest_id: dst})
+    });
+
+    if (!r.ok) throw new Error(`Server error: ${r.status}`);
+    const d = await r.json();
+    if (d.error) { showRouteError(d.error); return; }
+    if (!d.stops || d.stops.length === 0) { showRouteError("No route found between these stops."); return; }
+
+    // Draw path on map
+    if (routeLine) map.removeLayer(routeLine);
+    const coords = d.stops.map(s => [s.lat, s.lon]);
+    routeLine = L.polyline(coords, {color:"#00e5ff", weight:4, dashArray:"8,4", opacity:0.85}).addTo(map);
+    map.fitBounds(routeLine.getBounds(), {padding:[40,40]});
+
+    // Highlight start/end markers
+    d.stops.forEach((s, i) => {
+      const color = i === 0 ? "#00ff88" : i === d.stops.length-1 ? "#ff3d57" : "#00e5ff";
+      if (stopMarkers[s.stop_id]) {
+        stopMarkers[s.stop_id].setIcon(L.divIcon({
+          html: `<div style="background:${color};width:12px;height:12px;border-radius:50%;border:2px solid #fff;box-shadow:0 0 10px ${color}"></div>`,
+          iconSize:[16,16], iconAnchor:[8,8], className:""
+        }));
+      }
+    });
+
+    // Show path in sidebar
+    document.getElementById("routePath").innerHTML = d.stops.map((s,i) =>
+      (i > 0 ? `<span class="route-arrow">›</span>` : "") +
+      `<span class="route-stop">${s.name}</span>`
+    ).join("");
+
+    document.getElementById("routeMeta").innerHTML = `
+      <div class="rmeta-chip"><div class="rmeta-val">${d.total_time_min}</div><div class="rmeta-lbl">Minutes</div></div>
+      <div class="rmeta-chip"><div class="rmeta-val">${d.total_distance_km}</div><div class="rmeta-lbl">Km</div></div>
+      <div class="rmeta-chip"><div class="rmeta-val">${d.num_stops}</div><div class="rmeta-lbl">Stops</div></div>
+    `;
+    document.getElementById("routeResult").style.display = "block";
+
+    // Switch to map tab to show the route
+    switchTab("map", document.querySelectorAll(".tab")[0]);
+
+  } catch(e) {
+    console.error("Route error:", e);
+    showRouteError("Could not reach backend. Make sure Flask server is running on port 5000.");
+  } finally {
+    btn.textContent = "Find Optimal Route";
+    btn.disabled = false;
+  }
+}
+
+function showRouteError(msg) {
+  const res = document.getElementById("routeResult");
+  res.style.display = "block";
+  document.getElementById("routePath").innerHTML = `<span style="color:var(--red);font-size:12px">⚠ ${msg}</span>`;
+  document.getElementById("routeMeta").innerHTML = "";
+}
+
+// ── ANALYTICS CHARTS ──
+let chartInstances = {};
+async function loadAnalytics() {
+  try {
+    const [demandRes, crowdRes] = await Promise.all([
+      fetch(`${API}/demand-analysis`).then(r=>r.json()),
+      fetch(`${API}/crowd-analysis`).then(r=>r.json()),
+    ]);
+
+    const hours  = demandRes.hourly_demand.map(d => `${d.hour}:00`);
+    const avgs   = demandRes.hourly_demand.map(d => d.avg);
+    const maxs   = demandRes.hourly_demand.map(d => d.max);
+
+    const stopNames = demandRes.stop_averages.map(s => s.stop_name.split(" ").slice(0,2).join(" "));
+    const stopVals  = demandRes.stop_averages.map(s => s.passenger_count);
+
+    const defaults = { responsive: true, plugins: { legend: { labels: { color: "#5a7a9e", font: {family:"Space Mono",size:10} }}}};
+    const axisStyle = { ticks: { color: "#5a7a9e", font:{family:"Space Mono",size:10}}, grid: { color: "rgba(30,45,69,0.5)" }};
+
+    // Demand chart
+    if (chartInstances.demand) chartInstances.demand.destroy();
+    chartInstances.demand = new Chart(document.getElementById("demandChart"), {
+      type: "line",
+      data: {
+        labels: hours,
+        datasets: [
+          { label: "Avg Demand", data: avgs, borderColor: "#00e5ff", backgroundColor: "rgba(0,229,255,0.08)", tension: 0.4, fill: true, pointRadius: 3 },
+          { label: "Max Demand", data: maxs, borderColor: "#ff6b35", backgroundColor: "transparent", tension: 0.4, borderDash: [4,4], pointRadius: 0 }
+        ]
+      },
+      options: { ...defaults, scales: { x: axisStyle, y: axisStyle }}
+    });
+
+    // Stops chart
+    if (chartInstances.stops) chartInstances.stops.destroy();
+    chartInstances.stops = new Chart(document.getElementById("stopsChart"), {
+      type: "bar",
+      data: {
+        labels: stopNames,
+        datasets: [{ label: "Avg Passengers", data: stopVals, backgroundColor: "rgba(124,58,237,0.6)", borderColor: "#7c3aed", borderWidth: 1, borderRadius: 4 }]
+      },
+      options: { ...defaults, scales: { x: { ...axisStyle, ticks:{...axisStyle.ticks, maxRotation:45}}, y: axisStyle }}
+    });
+
+    // Compare chart
+    if (chartInstances.compare) chartInstances.compare.destroy();
+    chartInstances.compare = new Chart(document.getElementById("compareChart"), {
+      type: "doughnut",
+      data: {
+        labels: ["Weekday Avg", "Weekend Avg"],
+        datasets: [{ data: [crowdRes.weekday_avg, crowdRes.weekend_avg], backgroundColor: ["rgba(0,229,255,0.7)","rgba(255,107,53,0.7)"], borderColor: ["#00e5ff","#ff6b35"], borderWidth: 2 }]
+      },
+      options: { ...defaults }
+    });
+
+    // Peak hours
+    if (chartInstances.peak) chartInstances.peak.destroy();
+    const peakH = crowdRes.peak_hours.map(p => `${p.hour}:00`);
+    const peakV = crowdRes.peak_hours.map(p => p.passenger_count);
+    chartInstances.peak = new Chart(document.getElementById("peakChart"), {
+      type: "bar",
+      data: {
+        labels: peakH,
+        datasets: [{ label: "Passengers", data: peakV, backgroundColor: ["rgba(255,61,87,0.7)","rgba(255,107,53,0.7)","rgba(255,214,0,0.7)"], borderRadius: 6 }]
+      },
+      options: { ...defaults, scales: { x: axisStyle, y: axisStyle }}
+    });
+
+  } catch(e) { console.error("Analytics error:", e); }
+}
+
+// ── TIMETABLE ──
+async function loadTimetable() {
+  const route = document.getElementById("ttRoute").value;
+  const body  = document.getElementById("ttBody");
+  body.innerHTML = `<tr><td colspan="4" style="text-align:center;padding:20px"><span class="loader"></span></td></tr>`;
+  try {
+    const r = await fetch(`${API}/timetable/${route}`);
+    const d = await r.json();
+    body.innerHTML = d.timetable.map(t => {
+      const cls = t.demand_level.toLowerCase().replace(" ", "-").replace("peak", "peak").replace("high", "high").replace("moderate", "moderate").replace("low", "low");
+      return `
+        <tr>
+          <td>${t.time_range}</td>
+          <td class="demand-${cls}">${t.demand_level}</td>
+          <td>Every ${t.frequency_min} min</td>
+          <td>${t.buses_per_hour} buses</td>
+        </tr>`;
+    }).join("");
+  } catch(e) {
+    body.innerHTML = `<tr><td colspan="4" class="error-msg">Backend not reachable</td></tr>`;
+  }
+}
+
+// ── ML METRICS ──
+async function loadMetrics() {
+  try {
+    const r = await fetch(`${API}/metrics`);
+    const d = await r.json();
+    const dp = d.delay_prediction || {};
+    const dc = d.demand_clustering || {};
+
+    document.getElementById("metricsContent").innerHTML = `
+      <div class="metrics-title">🧠 ML Model Performance</div>
+
+      <div style="margin-bottom:20px">
+        <div style="font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:1px;margin-bottom:12px">
+          Model 1 · Gradient Boosting Regressor (Delay Prediction)
+        </div>
+        <div class="metrics-grid">
+          <div class="metric-box"><div class="metric-val">${dp.MAE ?? '—'}</div><div class="metric-lbl">MAE</div><div class="metric-sub">Mean Abs Error (min)</div></div>
+          <div class="metric-box"><div class="metric-val">${dp.RMSE ?? '—'}</div><div class="metric-lbl">RMSE</div><div class="metric-sub">Root Mean Sq Error</div></div>
+          <div class="metric-box"><div class="metric-val">${dp.R2 ?? '—'}</div><div class="metric-lbl">R² Score</div><div class="metric-sub">Variance explained</div></div>
+          <div class="metric-box"><div class="metric-val">${dp.train_samples ?? '—'}</div><div class="metric-lbl">Train Samples</div></div>
+          <div class="metric-box"><div class="metric-val">${dp.test_samples ?? '—'}</div><div class="metric-lbl">Test Samples</div></div>
+        </div>
+      </div>
+
+      <div style="border-top:1px solid var(--border);padding-top:20px">
+        <div style="font-size:12px;color:var(--muted);text-transform:uppercase;letter-spacing:1px;margin-bottom:12px">
+          Model 2 · K-Means Clustering (Demand Analysis)
+        </div>
+        <div class="metrics-grid">
+          <div class="metric-box"><div class="metric-val">${dc.n_clusters ?? '—'}</div><div class="metric-lbl">Clusters</div><div class="metric-sub">Demand segments</div></div>
+          <div class="metric-box"><div class="metric-val">${dc.inertia?.toFixed(0) ?? '—'}</div><div class="metric-lbl">Inertia</div><div class="metric-sub">Within-cluster SS</div></div>
+          <div class="metric-box"><div class="metric-val">${dc.samples ?? '—'}</div><div class="metric-lbl">Samples</div><div class="metric-sub">Training records</div></div>
+        </div>
+      </div>
+
+      <div style="margin-top:20px;padding:14px;background:var(--bg);border-radius:8px;border:1px solid var(--border)">
+        <div style="font-size:11px;color:var(--muted);margin-bottom:8px;text-transform:uppercase;letter-spacing:1px">Algorithm Used</div>
+        <div style="font-size:12px;line-height:1.8">
+          🔹 <b>Delay Prediction:</b> Gradient Boosting Regressor (sklearn) — Features: hour, day, congestion, demand<br>
+          🔹 <b>Demand Clustering:</b> K-Means (k=4) — Segments: Low / Moderate / High / Peak<br>
+          🔹 <b>Route Optimization:</b> Dijkstra's Algorithm — Congestion-weighted graph traversal<br>
+          🔹 <b>Timetable:</b> Rule-based optimizer using cluster predictions
+        </div>
+      </div>
+    `;
+  } catch(e) {
+    document.getElementById("metricsContent").innerHTML = `<div class="error-msg">⚠ Backend not running. Start server first.</div>`;
+  }
+}
+
+// ── TAB SWITCHER ──
+function switchTab(id, el) {
+  document.querySelectorAll(".tab-content").forEach(t => t.classList.remove("active"));
+  document.querySelectorAll(".tab").forEach(t => t.classList.remove("active"));
+  document.getElementById("tab-" + id).classList.add("active");
+  if (el) el.classList.add("active");
+  if (id === "analytics") loadAnalytics();
+  if (id === "metrics")   loadMetrics();
+}
+
+// ── FIX TAB CLICKS ──
+document.querySelectorAll(".tab").forEach((tab, i) => {
+  const ids = ["map","analytics","timetable","metrics"];
+  tab.onclick = () => switchTab(ids[i], tab);
+});
+
+// ── INIT ──
+(async () => {
+  await loadStops();
+  await loadVehicles();
+  // Refresh vehicles every 5s
+  setInterval(loadVehicles, 5000);
+})();
+</script>
+</body>
+</html>
